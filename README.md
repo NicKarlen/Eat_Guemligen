@@ -1,0 +1,123 @@
+# Zmittag in Gümligen
+
+Die Tagesmenüs der Restaurants in Gümligen auf einer Seite, jeden Werktag frisch.
+
+**Live:** https://nickarlen.github.io/Eat_Guemligen/
+
+The site is fully static (GitHub Pages). A computer at home runs a small job every
+weekday morning: it reads the restaurant websites, lets **Claude Code** turn them into
+structured menus, writes `docs/data/menus.json` and pushes it. The site reads that JSON.
+
+```
+ 05:00 standalone computer                                  GitHub
+ ┌───────────────────────────────────────────────┐          ┌──────────────────────┐
+ │ scraper/run_daily.py                          │          │ main branch          │
+ │  1 fetch.py    Playwright + PDF text  ─┐      │   push   │  docs/  (Pages root) │
+ │  2 extract.py  claude -p, no tools   ◄─┘      │ ───────► │   data/menus.json    │──► website
+ │  3 build.py    validate → menus.json          │          │   data/archive/…     │
+ │  4 git commit + push docs/data                │          └──────────────────────┘
+ └───────────────────────────────────────────────┘
+```
+
+The old Django/Render version lives on the branch `legacy-django`.
+
+## Repository layout
+
+| Path | What it is |
+| --- | --- |
+| `docs/` | The website (GitHub Pages serves this folder). Plain HTML/CSS/JS, no build step. |
+| `docs/data/restaurants.json` | **The one file to edit** to add, remove or move a restaurant. |
+| `docs/data/menus.json` | Generated every weekday. Don't edit by hand. |
+| `docs/data/archive/` | One file per day, kept 90 days. |
+| `scraper/` | The daily job (Python). |
+
+## Set up the standalone computer
+
+Needs: Python 3.11+, Git, and [Claude Code](https://docs.claude.com/en/docs/claude-code) logged in with your account.
+
+```bash
+git clone https://github.com/NicKarlen/Eat_Guemligen.git
+cd Eat_Guemligen
+python -m venv .venv
+.venv/Scripts/pip install -r scraper/requirements.txt        # macOS/Linux: .venv/bin/pip
+.venv/Scripts/python -m playwright install chromium
+claude                                                       # log in once, then exit
+```
+
+Make sure `git push` works without a prompt (Git Credential Manager on Windows, or an SSH key).
+
+**Test run** (writes the JSON but doesn't commit):
+
+```bash
+.venv/Scripts/python scraper/run_daily.py --no-git
+```
+
+Then a real run with `--no-push` to check the commit, and finally without flags.
+
+### Schedule it
+
+**Windows:** registers a Task Scheduler job (Mon–Fri 05:00):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scraper\install_windows_task.ps1
+```
+
+**macOS / Linux:** `crontab -e`:
+
+```
+0 5 * * 1-5  cd /path/to/Eat_Guemligen && .venv/bin/python scraper/run_daily.py >> scraper/logs/cron.log 2>&1
+```
+
+The computer must be on (or able to wake) at 05:00 and the user logged in, because the
+Claude login and the Git credentials live in that user's profile.
+
+## Daily job options
+
+```
+python scraper/run_daily.py                 # normal run (skips Sat/Sun)
+python scraper/run_daily.py --no-push       # commit, don't push
+python scraper/run_daily.py --no-git        # no pull/commit/push
+python scraper/run_daily.py --only coop     # a single restaurant (repeatable)
+python scraper/run_daily.py --skip-fetch    # reuse the last fetch, only re-run Claude
+python scraper/run_daily.py --force         # also on weekends
+```
+
+Environment variables: `EAT_CLAUDE_MODEL` (default `sonnet`), `EAT_CLAUDE_PARALLEL` (3),
+`EAT_CLAUDE_TIMEOUT` (300 s), `EAT_CLAUDE_BIN` (path to `claude`), `EAT_DATE` (pretend it's
+another day, `YYYY-MM-DD`, for testing).
+
+Logs are in `scraper/logs/<date>.log`; the raw fetched content of the last run is in
+`scraper/work/` (both gitignored).
+
+If **no** restaurant yields a usable result (e.g. Claude is logged out), the job publishes
+nothing and exits with code 1. The site then shows the last menus and says they aren't from today.
+
+## Add a restaurant
+
+Add an entry to `docs/data/restaurants.json`:
+
+```json
+{
+  "id": "new-place",
+  "name": "New Place",
+  "website": "https://example.ch/",
+  "map": { "x": 42.5, "y": 60 },
+  "source": { "type": "html", "url": "https://example.ch/mittag" },
+  "hints": "Only the 'Mittagsmenü' section."
+}
+```
+
+- `map.x` / `map.y`: position in percent on `docs/assets/map.jpg`.
+- `pin`: optional short label for the map pin.
+- `source.type`: `html` (rendered with Playwright), `pdf` (`strategy: "keyword"` with `page` + `keyword`
+  regex, or `strategy: "redirect"` with `urls`), or `none` (listed without menu).
+- `hints`: free-text guidance for Claude about this restaurant's page.
+- `legacy_id`: only for restaurants from the old site, keeps old `?r=<number>` links working.
+
+Then test: `python scraper/run_daily.py --no-git --only new-place`.
+
+## Run the website locally
+
+```bash
+cd docs && python -m http.server 8000
+```

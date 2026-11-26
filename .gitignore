@@ -1,0 +1,15 @@
+.env
+*.env
+env/
+venv/
+.venv/
+__pycache__/
+*.pyc
+staticfiles/
+
+# local Claude Code settings (machine-specific)
+.claude/settings.local.json
+
+# scraper scratch output
+scraper/work/
+scraper/logs/

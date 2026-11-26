@@ -1,0 +1,180 @@
+{
+  "_comment": "Single source of truth for restaurants. The website reads name/pin (optional short map label)/website/map; the scraper reads source. map.x / map.y are percentages (0-100) on docs/assets/map.jpg. source.type: html | pdf | none. legacy_id keeps old share links (?r=<number>) working. priority (optional, lower = higher up) pins a restaurant to the top of the list by default; the user's Merkliste still comes first.",
+  "restaurants": [
+    {
+      "id": "sv-ubs",
+      "legacy_id": 1,
+      "priority": 1,
+      "name": "SV UBS",
+      "subtitle": "Personalrestaurant, ehemals CS",
+      "website": "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu",
+      "map": {
+        "x": 8,
+        "y": 27
+      },
+      "source": {
+        "type": "html",
+        "url": "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu",
+        "reducer": "sv"
+      },
+      "hints": "Angular page with one tab per weekday. Only use the dishes of the active/selected day tab. The salad buffet is priced per 100 g; keep it and put the unit in the description."
+    },
+    {
+      "id": "sv-haco",
+      "legacy_id": 2,
+      "priority": 2,
+      "name": "SV HACO Giardino",
+      "pin": "SV HACO",
+      "subtitle": "Personalrestaurant",
+      "website": "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC",
+      "map": {
+        "x": 53,
+        "y": 64.5
+      },
+      "source": {
+        "type": "html",
+        "url": "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC",
+        "reducer": "sv"
+      },
+      "hints": "Angular page with one tab per weekday. Only use the dishes of the active/selected day tab."
+    },
+    {
+      "id": "coop",
+      "legacy_id": 4,
+      "name": "Coop Restaurant",
+      "pin": "Coop",
+      "website": "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html",
+      "map": {
+        "x": 11,
+        "y": 54
+      },
+      "source": {
+        "type": "html",
+        "url": "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html",
+        "reducer": "coop"
+      },
+      "hints": "Only the dishes in the column 'Tagesmenü' for today's date. Keep dish names short (max ~5 words) and move the rest into the description."
+    },
+    {
+      "id": "mattenhof",
+      "legacy_id": 8,
+      "name": "Mattenhof",
+      "website": "https://www.restaurant-mattenhof.ch/tageskarte/",
+      "map": {
+        "x": 25.5,
+        "y": 33
+      },
+      "source": {
+        "type": "html",
+        "url": "https://www.restaurant-mattenhof.ch/tageskarte/",
+        "reducer": "mattenhof"
+      },
+      "hints": "Only the block 'Tagesmenü' (usually Fleisch / Vegetarisch / Wochenhit). Ignore the permanent à-la-carte menu."
+    },
+    {
+      "id": "bonapp",
+      "legacy_id": 9,
+      "name": "bonapp",
+      "website": "https://bonapp.ch/?page_id=632",
+      "map": {
+        "x": 23,
+        "y": 12
+      },
+      "source": {
+        "type": "pdf",
+        "strategy": "keyword",
+        "page": "https://bonapp.ch/?page_id=632",
+        "keyword": "Menueplan"
+      },
+      "hints": "Weekly PDF menu plan. Only today's weekday. Menu 1 is usually with meat, Menu 2 without meat."
+    },
+    {
+      "id": "allee-cafe",
+      "legacy_id": 10,
+      "name": "Allee Café",
+      "website": "https://allee-cafe.ch/",
+      "map": {
+        "x": 85,
+        "y": 94
+      },
+      "source": {
+        "type": "pdf",
+        "strategy": "redirect",
+        "urls": [
+          "https://alenia.ch/menuplan-allee-cafe-aktuell/",
+          "https://alenia.ch/menuplan-allee-cafe-naechste-woche/"
+        ]
+      },
+      "hints": "Two weekly PDFs (this week and next week). Only today's date."
+    },
+    {
+      "id": "acappella",
+      "legacy_id": 11,
+      "name": "Acappella",
+      "website": "https://www.restaurant-acappella.ch/",
+      "map": {
+        "x": 96,
+        "y": 70
+      },
+      "source": {
+        "type": "pdf",
+        "strategy": "keyword",
+        "page": "https://www.restaurant-acappella.ch/",
+        "keyword": "Wochen\\s*karte"
+      },
+      "hints": "Weekly PDF ('Wochenkarte'). Use today's 'Teller' dishes. A 'Chefempfehlung' valid all week may be included."
+    },
+    {
+      "id": "sunan-thai",
+      "legacy_id": 3,
+      "name": "Sunan Thai",
+      "website": "https://www.sunan-thai.ch/",
+      "map": {
+        "x": 28,
+        "y": 55
+      },
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "bas-kebap",
+      "legacy_id": 5,
+      "name": "BAS Kebap-Laden",
+      "website": "https://share.google/qoXUX7pYXh5RqBav8",
+      "map": {
+        "x": 7.3,
+        "y": 70.5
+      },
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "shokdee-thai",
+      "legacy_id": 6,
+      "name": "Shokdee Thai",
+      "website": "http://www.thai-shokdee.ch/",
+      "map": {
+        "x": 23.5,
+        "y": 47.5
+      },
+      "source": {
+        "type": "none"
+      }
+    },
+    {
+      "id": "vennerstoeckli",
+      "legacy_id": 7,
+      "name": "Vennerstöckli",
+      "website": "https://www.vennerstoeckli.ch/",
+      "map": {
+        "x": 21,
+        "y": 49
+      },
+      "source": {
+        "type": "none"
+      }
+    }
+  ]
+}

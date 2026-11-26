@@ -1,0 +1,240 @@
+{
+  "schema": 2,
+  "date": "2026-11-27",
+  "weekday": "Freitag",
+  "generated_at": "2026-11-26T19:29:53+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "items": [
+        {
+          "name": "Poulet Sweet & Sour",
+          "description": "Mit Basmatireis und gebratenem Wokgemüse mit Sesam",
+          "price": "15.50",
+          "category": "Favorite",
+          "vegi": false
+        },
+        {
+          "name": "Kebabteller Gümligenpark",
+          "description": "Cocktailsauce, Pommes Frites | Saisonsalat",
+          "price": "19.50",
+          "category": "Chefs Choice",
+          "vegi": false
+        },
+        {
+          "name": "Tofu Sweet & Sour",
+          "description": "Mit Basmatireis und gebratenem Wokgemüse mit Sesam",
+          "price": "14.50",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Herbstliches Salatbuffet",
+          "description": "Mit warmen Beilagen zum Ergänzen; Preis pro 100 g",
+          "price": "3.50",
+          "category": "Variety",
+          "vegi": false
+        }
+      ]
+    },
+    "sv-haco": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "items": [
+        {
+          "name": "The New York Burger",
+          "description": "Schweizer Rindfleisch, Burger Relish, Gurken, Tomaten, Zwiebeln, Salat, Brioche Bun, Pommes Frites",
+          "price": "19.20",
+          "category": "Vom Chef",
+          "vegi": false
+        },
+        {
+          "name": "Pasta Festival",
+          "description": "Spaghetti, Rindsbolognese oder Tomatensauce, Menüsalat",
+          "price": "13.60",
+          "category": "Traditional",
+          "vegi": false
+        },
+        {
+          "name": "Pasta Festival",
+          "description": "Spaghetti, Pesto, Menüsalat",
+          "price": "13.60",
+          "category": "Vitality",
+          "vegi": true
+        }
+      ]
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Crispy Tenders",
+          "description": "Mit veganer Sriracha-Mayo, Pilawreis und Bio-Spinat",
+          "price": "13.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Lachs-Goldbutt-Duo",
+          "description": "Auf Cherrytomaten mit Oliven-Fregola Sarda und knackigem Marktsalat",
+          "price": "15.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Penne all'arrabbiata",
+          "description": "Mit Rindshackbällchen",
+          "price": "9.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Paniertes Kalbsschnitzel",
+          "description": "Knusprig & goldbraun, mit Preiselbeersauce und Zitrone, Beilagen nach Wahl",
+          "price": "19.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        }
+      ]
+    },
+    "mattenhof": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "items": [
+        {
+          "name": "Buntbarschfilet",
+          "description": "Alpenkräuter paniert, Blattspinat, Kartoffelfächer",
+          "price": "19.50",
+          "category": "Fisch",
+          "vegi": false
+        },
+        {
+          "name": "Bio Risotto mit Feigen & Portwein",
+          "description": "Gebratene Tofuwürfel",
+          "price": "18.50",
+          "category": "Vegetarisch",
+          "vegi": true
+        },
+        {
+          "name": "Rindsgeschnetzeltes Stroganoff",
+          "description": "Paprikarahmsauce, Spätzli, Pilze, Peperoni, Champignons",
+          "price": "31.50",
+          "category": "Wochenhit",
+          "vegi": false
+        }
+      ]
+    },
+    "bonapp": {
+      "status": "ok",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/11/Menueplan-EG-Woche-48.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/11/Menueplan-EG-Woche-49.pdf"
+      ],
+      "items": [
+        {
+          "name": "Hackbraten an grüner Pfeffersauce",
+          "description": "Kartoffelgratin, Blattspinat",
+          "price": "14.50",
+          "category": "Menu 1",
+          "vegi": false
+        },
+        {
+          "name": "Gemüsepuffer an grüner Pfeffersauce",
+          "description": "Kartoffelgratin, Blattspinat",
+          "price": "13.50",
+          "category": "Menu 2",
+          "vegi": true
+        }
+      ]
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-48-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-49-Allee-Cafe.pdf"
+      ],
+      "items": [
+        {
+          "name": "Pochierter Kabeljau",
+          "description": "An Kräuterrahmsauce, Weissweinrisotto, gratinierter Fenchel. Herkunft: China",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "Waadtländer Saucisson",
+          "description": "Senf, auf Lauchgemüse, Salzkartoffeln",
+          "price": "17.50",
+          "category": "Menü 2",
+          "vegi": false
+        },
+        {
+          "name": "Überbackene Kartoffelgnocchi",
+          "description": "Mit Käse an Tomatensauce",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ]
+    },
+    "acappella": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/23._-_27.11.2026_Wochenkarte_aca..pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/30.-_04.12.2026_Wochenkarte_aca..pdf"
+      ],
+      "items": [
+        {
+          "name": "Wildbratwurst an Thymianjus",
+          "description": "Polenta & Rotkraut mit Marroni",
+          "price": "18.50",
+          "category": "Teller 1",
+          "vegi": false
+        },
+        {
+          "name": "Truten-Saltimbocca an Marsalajus",
+          "description": "Fregola Sarda-Teigwaren & Broccoli mit Mandeln",
+          "price": "18.50",
+          "category": "Teller 2",
+          "vegi": false
+        },
+        {
+          "name": "Frühlingsrollen süss-sauer",
+          "description": "Gebratener Reis mit Gemüse & Ei",
+          "price": "18.50",
+          "category": "Teller 3",
+          "vegi": true
+        },
+        {
+          "name": "Rehgeschnetzeltes",
+          "description": "An Wildrahmsauce mit Preiselbeeren, Spätzli & Herbstgemüse",
+          "price": "42.00",
+          "category": "acappella Hit",
+          "vegi": false
+        }
+      ]
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}

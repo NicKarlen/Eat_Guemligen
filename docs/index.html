@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zmittag in Gümligen – Tagesmenüs von heute</title>
+  <meta name="description" content="Die Tagesmenüs der Restaurants und Personalrestaurants in Gümligen, jeden Morgen frisch: SV UBS, SV HACO, Coop, Mattenhof, bonapp, Allee Café, Acappella und mehr – mit Karte.">
+  <meta name="theme-color" content="#d6d7d3">
+  <meta name="google-site-verification" content="nc4oT8wmW87t6436NBXeoGztaV63tzzm93ssSH5EMj0">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+
+  <meta property="og:title" content="Zmittag in Gümligen – Tagesmenüs von heute">
+  <meta property="og:description" content="Alle Tagesmenüs in Gümligen auf einen Blick, jeden Morgen aktualisiert.">
+  <meta property="og:image" content="https://nickarlen.github.io/Eat_Guemligen/assets/social.png">
+  <meta property="og:url" content="https://nickarlen.github.io/Eat_Guemligen/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_CH">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preload" href="data/menus.json" as="fetch" crossorigin>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="housing">
+    <header class="top">
+      <div class="top-row">
+        <h1 class="brand">Zmittag in Gümligen</h1>
+        <div class="flapboard" id="flapboard" aria-live="polite"></div>
+      </div>
+      <p class="status" id="status">Menüs werden geladen …</p>
+
+      <div class="keys" role="group" aria-label="Filter">
+        <button class="key" type="button" data-filter="vegi" aria-pressed="false"><span class="led" aria-hidden="true"></span>Vegi</button>
+        <button class="key" type="button" data-filter="cheap" aria-pressed="false"><span class="led" aria-hidden="true"></span>Bis 15.–</button>
+        <button class="key" type="button" data-filter="fav" aria-pressed="false"><span class="led" aria-hidden="true"></span>Merkliste</button>
+      </div>
+    </header>
+
+    <main class="deck" id="deck" data-view="list">
+      <section class="modules" id="modules" aria-label="Tagesmenüs">
+        <noscript><p class="plate notice">Diese Seite braucht JavaScript, um die Menüs anzuzeigen.</p></noscript>
+      </section>
+
+      <section class="screen-wrap" aria-label="Karte">
+        <div class="bezel">
+          <div class="screen" id="screen">
+            <div class="canvas" id="canvas">
+              <img src="assets/map.jpg" alt="Karte von Gümligen mit den Restaurants" width="3683" height="1861" draggable="false">
+            </div>
+          </div>
+          <div class="zoom" role="group" aria-label="Zoom">
+            <button class="knob" type="button" id="zoomOut" aria-label="Verkleinern">−</button>
+            <button class="knob" type="button" id="zoomIn" aria-label="Vergrössern">+</button>
+          </div>
+        </div>
+        <div id="aside"></div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <p>Jeden Werktag um 5 Uhr automatisch von den Websites der Restaurants gelesen. Ohne Gewähr: Im Zweifel gilt die Website des Restaurants.</p>
+      <p><a href="https://github.com/NicKarlen/Eat_Guemligen/issues/new" target="_blank" rel="noopener">Fehler melden oder Restaurant vorschlagen</a>. En Guete!</p>
+    </footer>
+  </div>
+
+  <nav class="switch" aria-label="Ansicht">
+    <button class="key" type="button" data-view="list" aria-pressed="true">Menüs</button>
+    <button class="key" type="button" data-view="map" aria-pressed="false">Karte</button>
+  </nav>
+
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet-scrim" data-close></div>
+    <div class="sheet-body" role="dialog" aria-modal="true" aria-label="Restaurant">
+      <button class="knob sheet-close" type="button" data-close aria-label="Schliessen">×</button>
+      <div id="sheetContent"></div>
+    </div>
+  </div>
+</body>
+</html>
