@@ -13,3 +13,6 @@ staticfiles/
 # scraper scratch output
 scraper/work/
 scraper/logs/
+
+# mascot notes also cover other projects; only the image is needed here
+Maskottchen/*.txt

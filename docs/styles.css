@@ -4,19 +4,23 @@
    Inspired by Braun / Dieter Rams devices, Teenage Engineering and the
    split-flap boards of Swiss railway stations. */
 
+/* Colours come from Fino, the mascot: his navy line-art is the ink of the whole
+   device (text, flaps, bezel), his lavender tints the aluminium. Signal orange is
+   the complementary colour and stays reserved for LEDs and active state. */
 :root {
-  --housing: #d6d7d3;      /* anodised aluminium */
-  --housing-dark: #b9bbb5;
-  --plate: #f1f1ee;        /* face plates */
-  --plate-edge: #c4c6c0;
-  --ink: #1f201d;
-  --muted: #676963;
+  --housing: #d8d8de;      /* anodised aluminium, lavender cast */
+  --housing-dark: #babac6;
+  --plate: #f3f3f6;        /* face plates */
+  --plate-edge: #c8c8d4;
+  --ink: #1d1d4b;          /* Fino navy */
+  --muted: #5e5e7c;
+  --lavender: #b8b3e8;     /* Fino's fur/props */
   --signal: #ff5a1f;       /* signal orange: LEDs, pins, active state */
   --signal-ink: #c43f0b;   /* orange dark enough for text on light plates */
   --veg: #2f8a4f;
   --screen: #1b2741;       /* the map's own navy */
-  --flap: #262724;
-  --flap-ink: #f4f4ef;
+  --flap: #1d1d4b;
+  --flap-ink: #f3f3fa;
 
   --font: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --r-plate: 6px;
@@ -28,15 +32,15 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --housing: #2a2b28;
-    --housing-dark: #1d1e1b;
-    --plate: #353632;
-    --plate-edge: #1a1b18;
-    --ink: #ecece6;
-    --muted: #a3a59d;
+    --housing: #1e1e34;
+    --housing-dark: #141426;
+    --plate: #2a2a45;
+    --plate-edge: #13132a;
+    --ink: #ececf7;
+    --muted: #a6a6c6;
     --signal-ink: #ff8a5c;
     --veg: #5fc283;
-    --flap: #161714;
+    --flap: #0f0f24;
     color-scheme: dark;
   }
 }
@@ -129,7 +133,7 @@ a { color: inherit; }
   font-variation-settings: "wdth" 80;
   font-variant-numeric: tabular-nums;
   color: var(--flap-ink);
-  background: linear-gradient(var(--flap) 0 49%, #000 49% 51%, #31322e 51%);
+  background: linear-gradient(var(--flap) 0 49%, #08081c 49% 51%, color-mix(in srgb, var(--flap) 82%, #fff) 51%);
   border-radius: 3px;
   box-shadow: 0 1px 0 rgb(0 0 0 / .4);
   perspective: 200px;
@@ -184,7 +188,7 @@ a { color: inherit; }
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: #9a9c95;
+  background: #a3a3b8;
   box-shadow: inset 0 1px 1px rgb(0 0 0 / .35);
 }
 .key[aria-pressed="true"] .led {
@@ -225,7 +229,7 @@ a { color: inherit; }
   box-shadow: inset 0 1px 0 rgb(255 255 255 / .6), 0 2px 0 var(--housing-dark);
 }
 @media (prefers-color-scheme: dark) {
-  .plate, .key { box-shadow: inset 0 1px 0 rgb(255 255 255 / .06), 0 2px 0 #121310; }
+  .plate, .key { box-shadow: inset 0 1px 0 rgb(255 255 255 / .06), 0 2px 0 #0b0b1c; }
   .key { --depth: 3px; }
 }
 
@@ -391,7 +395,7 @@ a { color: inherit; }
   min-width: 0;
   padding: 10px;
   border-radius: 14px;
-  background: linear-gradient(#3a3b37, #262724);
+  background: linear-gradient(#34346a, #1d1d4b);
   box-shadow: inset 0 1px 0 rgb(255 255 255 / .12), 0 2px 0 var(--housing-dark);
 }
 /* Desktop: the screen has the map's own proportions, so zoom 1 shows all of Gümligen.
@@ -494,29 +498,70 @@ a { color: inherit; }
   width: 40px;
   height: 40px;
   padding: 0 0 2px;
-  border: 1px solid #111;
+  border: 1px solid #0b0b22;
   border-radius: 50%;
   font: inherit;
   font-size: 1.35rem;
   font-weight: 500;
-  color: #e9e9e4;
-  background: radial-gradient(circle at 50% 35%, #4a4b47, #232421 70%);
-  box-shadow: 0 2px 0 #0d0d0c, inset 0 1px 0 rgb(255 255 255 / .18);
+  color: #ececf7;
+  background: radial-gradient(circle at 50% 35%, #46468a, #1d1d4b 70%);
+  box-shadow: 0 2px 0 #0b0b22, inset 0 1px 0 rgb(255 255 255 / .2);
   cursor: pointer;
 }
-.knob:active { transform: translateY(1px); box-shadow: 0 1px 0 #0d0d0c, inset 0 1px 0 rgb(255 255 255 / .1); }
+.knob:active { transform: translateY(1px); box-shadow: 0 1px 0 #0b0b22, inset 0 1px 0 rgb(255 255 255 / .1); }
 .knob:disabled { opacity: .45; cursor: default; }
+
+/* ---------------------------------------------------------------- Fino stickers
+   Fino is applied like a die-cut sticker on the device: white border (baked into
+   the image), a slight tilt and a hard 1px "lift" shadow instead of a soft glow. */
+
+.sticker {
+  display: block;
+  height: auto;
+  rotate: -5deg;
+  filter: drop-shadow(0 2px 0 rgb(29 29 75 / .22));
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.brand-wrap {
+  display: flex;
+  align-items: center;
+  gap: clamp(8px, 1.4vw, 18px);
+  min-width: 0;
+}
+.brand-wrap .sticker {
+  width: clamp(78px, 7vw + 30px, 132px);
+  margin: -8px 0 -2px -4px;
+}
+
+.fino-note {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 18px 14px 12px;
+  color: var(--muted);
+}
+.fino-note .sticker { flex: none; width: 104px; rotate: 4deg; }
+.fino-note strong { display: block; color: var(--ink); font-size: 1.08rem; margin-bottom: 2px; }
+.fino-note p { margin: 0; max-width: 52ch; }
+.fino-note .key { margin-top: 10px; }
 
 /* ---------------------------------------------------------------- footer */
 
 .foot {
+  display: flex;
+  align-items: center;
+  gap: 14px;
   margin-top: calc(var(--gap) * 1.5);
   padding: 0 2px;
   color: var(--muted);
   font-size: .85rem;
-  max-width: 70ch;
 }
+.foot .sticker { flex: none; width: 86px; rotate: 3deg; }
+.foot-text { max-width: 70ch; }
 .foot p { margin: 0 0 4px; }
+.foot .guete { color: var(--ink); font-weight: 700; font-variation-settings: "wdth" 112; font-size: 1rem; }
 .foot a { color: var(--ink); text-underline-offset: 3px; }
 
 /* ---------------------------------------------------------------- mobile switch + sheet */
@@ -585,6 +630,8 @@ a { color: inherit; }
 
   .module { padding: 14px 14px 12px; }
   .module-name { font-size: 1.18rem; }
+  .fino-note { padding: 12px 14px 12px 8px; gap: 10px; }
+  .fino-note .sticker { width: 84px; }
 }
 
 @media (max-width: 420px) {

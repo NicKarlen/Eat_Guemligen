@@ -5,14 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Zmittag in Gümligen – Tagesmenüs von heute</title>
   <meta name="description" content="Die Tagesmenüs der Restaurants und Personalrestaurants in Gümligen, jeden Morgen frisch: SV UBS, SV HACO, Coop, Mattenhof, bonapp, Allee Café, Acappella und mehr – mit Karte.">
-  <meta name="theme-color" content="#d6d7d3">
+  <meta name="theme-color" content="#d8d8de" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1e1e34" media="(prefers-color-scheme: dark)">
   <meta name="google-site-verification" content="nc4oT8wmW87t6436NBXeoGztaV63tzzm93ssSH5EMj0">
-  <link rel="icon" type="image/png" href="assets/icon.png">
-  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="icon" type="image/png" href="assets/fino/favicon.png">
+  <link rel="apple-touch-icon" href="assets/fino/apple-touch-icon.png">
+  <link rel="preload" href="assets/fino/menu.webp" as="image">
 
   <meta property="og:title" content="Zmittag in Gümligen – Tagesmenüs von heute">
   <meta property="og:description" content="Alle Tagesmenüs in Gümligen auf einen Blick, jeden Morgen aktualisiert.">
-  <meta property="og:image" content="https://nickarlen.github.io/Eat_Guemligen/assets/social.png">
+  <meta property="og:image" content="https://nickarlen.github.io/Eat_Guemligen/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:url" content="https://nickarlen.github.io/Eat_Guemligen/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_CH">
@@ -28,7 +33,10 @@
   <div class="housing">
     <header class="top">
       <div class="top-row">
-        <h1 class="brand">Zmittag in Gümligen</h1>
+        <div class="brand-wrap">
+          <img class="sticker" src="assets/fino/menu.webp" width="420" height="379" alt="Fino, der Waschbär, mit Kochmütze und Menükarte">
+          <h1 class="brand">Zmittag in Gümligen</h1>
+        </div>
         <div class="flapboard" id="flapboard" aria-live="polite"></div>
       </div>
       <p class="status" id="status">Menüs werden geladen …</p>
@@ -62,8 +70,12 @@
     </main>
 
     <footer class="foot">
-      <p>Jeden Werktag um 5 Uhr automatisch von den Websites der Restaurants gelesen. Ohne Gewähr: Im Zweifel gilt die Website des Restaurants.</p>
-      <p><a href="https://github.com/NicKarlen/Eat_Guemligen/issues/new" target="_blank" rel="noopener">Fehler melden oder Restaurant vorschlagen</a>. En Guete!</p>
+      <img class="sticker" src="assets/fino/essen.webp" width="420" height="405" alt="" loading="lazy">
+      <div class="foot-text">
+        <p class="guete">En Guete!</p>
+        <p>Jeden Werktag um 5 Uhr automatisch von den Websites der Restaurants gelesen. Ohne Gewähr: Im Zweifel gilt die Website des Restaurants.</p>
+        <p><a href="https://github.com/NicKarlen/Eat_Guemligen/issues/new" target="_blank" rel="noopener">Fehler melden oder Restaurant vorschlagen</a></p>
+      </div>
     </footer>
   </div>
 

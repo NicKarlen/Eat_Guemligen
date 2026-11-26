@@ -32,5 +32,15 @@ The old Django version is on branch `legacy-django`; don't reintroduce a backend
 "Lunch instrument": aluminium housing, machined plates, physical keys that press down, split-flap
 date, the map as a screen in a bezel with orange LED pins. Inspired by Braun/Dieter Rams devices,
 Teenage Engineering and Swiss station split-flap boards. Font: Archivo (width axis: expanded for the
-title, condensed for small meta text). One accent colour: signal orange `#ff5a1f`; green only for "Vegi".
-No coloured left-border accent stripes anywhere. No generic gradient headers.
+title, condensed for small meta text). No coloured left-border accent stripes anywhere. No generic
+gradient headers.
+
+Mascot **Fino** (raccoon) is applied as die-cut stickers (`docs/assets/fino/*.webp`, tilted, hard
+lift shadow). His navy `#1d1d4b` is the ink of the whole UI (text, flaps, bezel, knobs) and his
+lavender tints the housing. Poses have fixed meanings: `menu` = header/brand, `kochen` = today's
+menus not there yet / loading, `essen` = weekend + footer "En Guete!", `servieren` = filter found
+nothing + social image. Signal orange `#ff5a1f` (complementary to Fino's violet) stays reserved for
+LEDs, pins and active state; green only for "Vegi".
+
+Regenerate assets after changing the mascot sheet: `python tools/cut_mascot.py` (stickers + favicons)
+and `python tools/make_og.py` (social preview). Both need Pillow/Playwright in the venv.

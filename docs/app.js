@@ -88,15 +88,34 @@ function renderStatus() {
   const when = formatTime(m.generated_at);
   const day = formatDay(m.date, { weekday: "long", day: "numeric", month: "long" });
 
-  if (m.date === today) {
-    el.innerHTML = `<strong>${withMenu} von ${total} Restaurants</strong> haben heute ein Tagesmenü online. Aktualisiert um ${when}.`;
-  } else {
-    const wd = new Date().toLocaleDateString("en-US", { timeZone: TZ, weekday: "short" });
-    const weekend = wd === "Sat" || wd === "Sun";
-    el.innerHTML = weekend
-      ? `Wochenende: Die meisten Kantinen haben zu. <span class="warn">Angezeigt werden die Menüs von ${esc(day)}.</span>`
-      : `<span class="warn">Die Menüs von heute sind noch nicht da.</span> Angezeigt: ${esc(day)}.`;
-  }
+  // the explanation for stale data lives in Fino's note above the list (staleNoteHTML)
+  el.innerHTML =
+    m.date === today
+      ? `<strong>${withMenu} von ${total} Restaurants</strong> haben heute ein Tagesmenü online. Aktualisiert um ${when}.`
+      : `<span class="warn">Nicht von heute:</span> Menüs von ${esc(day)}.`;
+}
+
+function isWeekend() {
+  const wd = new Date().toLocaleDateString("en-US", { timeZone: TZ, weekday: "short" });
+  return wd === "Sat" || wd === "Sun";
+}
+
+// Fino appears as a sticker beside short notes; the pose matches the situation.
+function finoNote(pose, title, text, extra = "") {
+  return `
+    <div class="plate fino-note">
+      <img class="sticker" src="assets/fino/${pose}.webp" width="420" height="400" alt="">
+      <div><strong>${title}</strong><p>${text}</p>${extra}</div>
+    </div>`;
+}
+
+function staleNoteHTML() {
+  const m = state.menus;
+  if (!m || m.date === todayISO()) return "";
+  const day = esc(formatDay(m.date, { weekday: "long", day: "numeric", month: "long" }));
+  return isWeekend()
+    ? finoNote("essen", "Wochenende, Fino hat frei.", `Die meisten Kantinen sind zu. Unten stehen die Menüs von ${day}.`)
+    : finoNote("kochen", "Fino kocht noch.", `Die Menüs von heute kommen an Werktagen kurz nach 5 Uhr. Bis dahin siehst du die von ${day}.`);
 }
 
 function renderFlaps() {
@@ -228,8 +247,11 @@ function renderModules() {
 
   if (!shown.length && state.menus) {
     html = filtering
-      ? `<div class="plate notice"><strong>Nichts gefunden</strong>Kein Gericht passt zu allen gewählten Filtern.<br><button class="key" type="button" data-act="clear">Filter zurücksetzen</button></div>`
-      : `<div class="plate notice"><strong>Heute noch keine Menüs</strong>Die Daten werden an Werktagen um 5 Uhr aktualisiert.</div>`;
+      ? finoNote("servieren", "Nichts gefunden.", "Fino hat unter jeder Glocke nachgeschaut: Kein Gericht passt zu allen gewählten Filtern.",
+          '<button class="key" type="button" data-act="clear">Filter zurücksetzen</button>')
+      : finoNote("kochen", "Heute noch keine Menüs.", "Kein Restaurant hat bisher ein Tagesmenü online. Die Daten werden an Werktagen kurz nach 5 Uhr aktualisiert.");
+  } else if (!filtering) {
+    html = staleNoteHTML() + html;
   }
   if (!filtering) html += withoutToday.sort(favFirst).map((r) => moduleHTML(r)).join("");
   // Restaurants without any online menu: under the map on desktop (next to their grey pins),

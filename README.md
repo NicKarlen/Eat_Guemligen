@@ -30,6 +30,7 @@ The old Django/Render version lives on the branch `legacy-django`.
 | `docs/data/menus.json` | Generated every weekday. Don't edit by hand. |
 | `docs/data/archive/` | One file per day, kept 90 days. |
 | `scraper/` | The daily job (Python). |
+| `Maskottchen/` | Source sheet of Fino, the mascot. `tools/cut_mascot.py` turns it into the stickers in `docs/assets/fino/`; `tools/make_og.py` renders the social preview `docs/assets/og.png`. |
 
 ## Set up the standalone computer
 
