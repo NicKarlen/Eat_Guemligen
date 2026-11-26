@@ -8,8 +8,12 @@ The site is fully static (GitHub Pages). A computer at home runs a small job eve
 weekday morning: it reads the restaurant websites, lets **Claude Code** turn them into
 structured menus, writes `docs/data/menus.json` and pushes it. The site reads that JSON.
 
+The job runs at **06:00, 08:30 and 10:30**. The first run fetches everything; the later
+ones only retry restaurants that had no menu for today yet (some publish late) and never
+overwrite a menu that was already found. A run with nothing new doesn't commit.
+
 ```
- 05:00 standalone computer                                  GitHub
+ 06:00 / 08:30 / 10:30 standalone computer                  GitHub
  ┌───────────────────────────────────────────────┐          ┌──────────────────────┐
  │ scraper/run_daily.py                          │          │ main branch          │
  │  1 fetch.py    Playwright + PDF text  ─┐      │   push   │  docs/  (Pages root) │
@@ -18,8 +22,6 @@ structured menus, writes `docs/data/menus.json` and pushes it. The site reads th
  │  4 git commit + push docs/data                │          └──────────────────────┘
  └───────────────────────────────────────────────┘
 ```
-
-The old Django/Render version lives on the branch `legacy-django`.
 
 ## Repository layout
 
@@ -57,7 +59,8 @@ Then a real run with `--no-push` to check the commit, and finally without flags.
 
 ### Schedule it
 
-**Windows:** registers a Task Scheduler job (Mon–Fri 05:00):
+**Windows:** registers one Task Scheduler task with three triggers (Mon–Fri 06:00, 08:30, 10:30;
+other times with `-Times 06:00,09:00`):
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File scraper\install_windows_task.ps1
@@ -66,16 +69,20 @@ powershell -ExecutionPolicy Bypass -File scraper\install_windows_task.ps1
 **macOS / Linux:** `crontab -e`:
 
 ```
-0 5 * * 1-5  cd /path/to/Eat_Guemligen && .venv/bin/python scraper/run_daily.py >> scraper/logs/cron.log 2>&1
+0  6    * * 1-5  cd /path/to/Eat_Guemligen && .venv/bin/python scraper/run_daily.py --retry-missing >> scraper/logs/cron.log 2>&1
+30 8,10 * * 1-5  cd /path/to/Eat_Guemligen && .venv/bin/python scraper/run_daily.py --retry-missing >> scraper/logs/cron.log 2>&1
 ```
 
-The computer must be on (or able to wake) at 05:00 and the user logged in, because the
-Claude login and the Git credentials live in that user's profile.
+The computer must be on (or able to wake) at these times and the user logged in, because the
+Claude login and the Git credentials live in that user's profile. If you change the times,
+also update `RUNS` in `docs/app.js` (the site tells visitors when Fino looks again).
 
 ## Daily job options
 
 ```
-python scraper/run_daily.py                 # normal run (skips Sat/Sun)
+python scraper/run_daily.py --retry-missing # what the schedule runs: only what's missing today
+                                            # (a full run if today has no data yet)
+python scraper/run_daily.py                 # full run of all restaurants (skips Sat/Sun)
 python scraper/run_daily.py --no-push       # commit, don't push
 python scraper/run_daily.py --no-git        # no pull/commit/push
 python scraper/run_daily.py --only coop     # a single restaurant (repeatable)

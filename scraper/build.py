@@ -2,6 +2,9 @@
 
 This is the trust boundary: whatever Claude returned is checked and normalised
 here, so the website only ever sees clean, predictable JSON.
+
+Several runs per day are merged: restaurants not processed in a run keep today's
+earlier entry, and a menu found earlier today is never replaced by a worse result.
 """
 from __future__ import annotations
 
@@ -55,16 +58,27 @@ def clean_items(raw_items) -> list[dict]:
     return items
 
 
-def run() -> dict:
+def previous_today() -> dict:
+    """Entries already published for today (from an earlier run), else {}."""
+    prev = read_json(MENUS_FILE, None)
+    if prev and prev.get("date") == today().isoformat():
+        return prev.get("restaurants", {})
+    return {}
+
+
+def run(only: set[str] | None = None) -> dict:
+    """only: restaurants processed in this run; all others keep today's earlier entry."""
     d = today()
+    stamp = now().isoformat(timespec="seconds")
     manifest = read_json(MANIFEST_FILE, {"restaurants": {}})["restaurants"]
     extracted = read_json(EXTRACTED_FILE, {})
+    previous = previous_today()
 
     out = {
         "schema": SCHEMA_VERSION,
         "date": d.isoformat(),
         "weekday": WEEKDAYS_DE[d.weekday()],
-        "generated_at": now().isoformat(timespec="seconds"),
+        "generated_at": stamp,
         "restaurants": {},
     }
     for r in load_restaurants():
@@ -72,23 +86,32 @@ def run() -> dict:
         if (r.get("source") or {}).get("type", "none") == "none":
             out["restaurants"][rid] = {"status": "no_source"}
             continue
-        m = manifest.get(rid)
+        prev = previous.get(rid)
+        m = manifest.get(rid) if (only is None or rid in only) else None
         if not m:
-            out["restaurants"][rid] = {"status": "fetch_failed", "error": "not fetched in this run"}
+            # not processed in this run (--only / --retry-missing): keep what today already has
+            out["restaurants"][rid] = prev or {"status": "fetch_failed", "error": "not fetched today"}
             continue
         if m["status"] != "ok":
-            out["restaurants"][rid] = {"status": "fetch_failed", "error": m.get("error", "")}
-            continue
-        x = extracted.get(rid) or {"status": "extract_failed", "error": "no extraction result"}
-        entry = {"status": x["status"], "source_urls": m.get("source_urls", [])}
-        if x["status"] == "ok":
-            entry["items"] = clean_items(x.get("items"))
-            if not entry["items"]:
-                entry["status"] = "no_menu_today"
-        if x.get("note"):
-            entry["note"] = clean_text(x["note"], 200)
-        if x.get("error"):
-            entry["error"] = clean_text(x["error"], 300)
+            entry = {"status": "fetch_failed", "error": m.get("error", "")}
+        else:
+            x = extracted.get(rid) or {"status": "extract_failed", "error": "no extraction result"}
+            entry = {"status": x["status"], "source_urls": m.get("source_urls", [])}
+            if x["status"] == "ok":
+                entry["items"] = clean_items(x.get("items"))
+                if not entry["items"]:
+                    entry["status"] = "no_menu_today"
+            if x.get("note"):
+                entry["note"] = clean_text(x["note"], 200)
+            if x.get("error"):
+                entry["error"] = clean_text(x["error"], 300)
+        entry["checked_at"] = stamp
+
+        # Never replace a menu found earlier today with a worse result from a later run
+        # (site hiccup, Claude timeout, page already switched to tomorrow, ...).
+        if prev and prev.get("status") == "ok" and entry["status"] != "ok":
+            log.info("keep %-16s earlier result from today (this run: %s)", rid, entry["status"])
+            entry = prev
         out["restaurants"][rid] = entry
 
     counts = {}

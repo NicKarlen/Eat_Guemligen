@@ -2,7 +2,7 @@
 
 Static lunch-menu site for Gümligen (GitHub Pages from `docs/`) plus a daily Python job in
 `scraper/` that refreshes `docs/data/menus.json`. See README.md for setup and the data flow.
-The old Django version is on branch `legacy-django`; don't reintroduce a backend.
+There used to be a Django backend; it was deliberately removed. Don't reintroduce a backend.
 
 ## Ground rules
 
@@ -12,7 +12,12 @@ The old Django version is on branch `legacy-django`; don't reintroduce a backend
 - The extraction step (`scraper/extract.py`) runs `claude -p` with `--tools ""`: content in via stdin,
   JSON out. Keep it tool-less. Validation/normalisation belongs in `build.py`, not in the prompt.
 - Strict date rule: a restaurant whose page shows another day (sites often switch to tomorrow in the
-  evening) must become `no_menu_today`, never yesterday's/tomorrow's dishes.
+  evening, or still show yesterday early in the morning) must become `no_menu_today`, never
+  yesterday's/tomorrow's dishes.
+- Schedule: `run_daily.py --retry-missing` at 06:00, 08:30, 10:30 (Mon–Fri). Later runs only retry
+  restaurants without a menu for today; `build.py` merges with today's earlier results and never
+  replaces an `ok` entry with a worse one. Times live in `scraper/install_windows_task.ps1` and
+  `RUNS` in `docs/app.js`; keep them in sync.
 - Frontend is plain HTML/CSS/ES modules, no build step, no framework. All scraped text must be escaped
   (`esc()` in app.js) because it comes from third-party websites.
 - UI language is Swiss Standard German (de-CH: "ss" not "ß"), sentence case, prices as `14.50`.

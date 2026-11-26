@@ -99,11 +99,24 @@ function renderStatus() {
 // Zurich wall clock as parts, so the logic doesn't depend on the visitor's time zone
 function zurichNow() {
   const parts = Object.fromEntries(
-    new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short", hour: "numeric", hourCycle: "h23" })
+    new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short", hour: "numeric", minute: "numeric", hourCycle: "h23" })
       .formatToParts(new Date())
       .map((p) => [p.type, p.value])
   );
-  return { weekday: parts.weekday, hour: Number(parts.hour) };
+  return { weekday: parts.weekday, minutes: Number(parts.hour) * 60 + Number(parts.minute) };
+}
+
+// When the job on the home computer runs (keep in sync with scraper/install_windows_task.ps1).
+const RUNS = ["6:00", "8:30", "10:30"];
+const toMin = (hm) => hm.split(":").reduce((h, m) => Number(h) * 60 + Number(m));
+
+// The next scheduled run later today, e.g. "8:30", or null after the last one / on weekends.
+function nextRun() {
+  if (isWeekend()) return null;
+  const { minutes } = zurichNow();
+  // small grace period: a run takes a few minutes before the data is online
+  const next = RUNS.find((hm) => toMin(hm) + 10 > minutes);
+  return next ? next.replace(":00", "") : null; // "6" / "8:30", read as "um 6 Uhr"
 }
 
 function isWeekend() {
@@ -149,13 +162,23 @@ function staleNoteHTML() {
     return finoNote("essen", "Wochenende, Fino hat frei.",
       `Die meisten Kantinen haben zu. Unten stehen die ${shown}.`);
   }
-  // Weekday: before ~7:00 the 5 o'clock update may simply still be running.
-  if (zurichNow().hour < 7) {
-    return finoNote("kochen", "Fino kocht noch.",
-      `Die Menüs von heute kommen kurz nach 5 Uhr. Bis dahin stehen unten die ${shown}.`);
+  // Weekday: as long as a scheduled run is still ahead, the menus may simply not be there yet.
+  const next = nextRun();
+  if (next) {
+    const when = next === RUNS[0].replace(":00", "")
+      ? `Die Menüs von heute kommen um ${next} Uhr.`
+      : `Die Menüs von heute sind noch nicht da, Fino versucht es um ${next} Uhr nochmals.`;
+    return finoNote("kochen", "Fino kocht noch.", `${when} Bis dahin stehen unten die ${shown}.`);
   }
   return finoNote("kochen", "Heute fehlen die frischen Menüs.",
     `Das Update von heute Morgen hat nicht geklappt. Unten stehen die ${shown}. Im Zweifel gilt die Website des Restaurants.`);
+}
+
+// For a restaurant without menu today: say when Fino looks again, if he still will.
+function retryHint() {
+  if (!state.menus || dataAgeDays() !== 0) return "";
+  const next = nextRun();
+  return next ? ` Fino schaut um ${next} Uhr nochmals nach.` : "";
 }
 
 function renderFlaps() {
@@ -229,12 +252,13 @@ function moduleHTML(r, { inSheet = false } = {}) {
       )
       .join("")}</ul>`;
   } else {
+    const retry = retryHint(); // while a later run is still due, nothing is final yet
     const msg = {
-      no_menu_today: "Heute kein Tagesmenü auf der Website gefunden.",
-      fetch_failed: "Die Website war heute Morgen nicht erreichbar.",
-      extract_failed: "Das Menü konnte heute nicht gelesen werden.",
+      no_menu_today: retry ? "Noch kein Tagesmenü auf der Website." : "Heute kein Tagesmenü auf der Website gefunden.",
+      fetch_failed: retry ? "Die Website war bisher nicht erreichbar." : "Die Website war heute Morgen nicht erreichbar.",
+      extract_failed: retry ? "Das Menü konnte bisher nicht gelesen werden." : "Das Menü konnte heute nicht gelesen werden.",
     }[entry.status] || "Kein Tagesmenü verfügbar.";
-    body = `<p class="module-note">${msg} ${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">Auf der Website nachsehen</a>` : ""}</p>`;
+    body = `<p class="module-note">${msg}${retry} ${site ? `<a href="${esc(site)}" target="_blank" rel="noopener">Auf der Website nachsehen</a>` : ""}</p>`;
   }
 
   return `
@@ -289,7 +313,7 @@ function renderModules() {
     html = filtering
       ? finoNote("servieren", "Nichts gefunden.", "Fino hat unter jeder Glocke nachgeschaut: Kein Gericht passt zu allen gewählten Filtern.",
           '<button class="key" type="button" data-act="clear">Filter zurücksetzen</button>')
-      : finoNote("kochen", "Heute noch keine Menüs.", "Kein Restaurant hat bisher ein Tagesmenü online. Die Daten werden an Werktagen kurz nach 5 Uhr aktualisiert.");
+      : finoNote("kochen", "Heute noch keine Menüs.", `Kein Restaurant hat bisher ein Tagesmenü online.${retryHint() || " Die Daten werden an Werktagen um 6, 8:30 und 10:30 Uhr aktualisiert."}`);
   } else if (!filtering) {
     html = staleNoteHTML() + html;
   }
