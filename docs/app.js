@@ -84,20 +84,46 @@ function renderStatus() {
   }
   const withMenu = Object.values(m.restaurants).filter((e) => e.status === "ok").length;
   const total = state.restaurants.length;
-  const today = todayISO();
-  const when = formatTime(m.generated_at);
-  const day = formatDay(m.date, { weekday: "long", day: "numeric", month: "long" });
+  const age = dataAgeDays();
 
-  // the explanation for stale data lives in Fino's note above the list (staleNoteHTML)
-  el.innerHTML =
-    m.date === today
-      ? `<strong>${withMenu} von ${total} Restaurants</strong> haben heute ein Tagesmenü online. Aktualisiert um ${when}.`
-      : `<span class="warn">Nicht von heute:</span> Menüs von ${esc(day)}.`;
+  // the longer explanation for other days lives in Fino's note above the list (staleNoteHTML)
+  if (age === 0) {
+    el.innerHTML = `<strong>${withMenu} von ${total} Restaurants</strong> haben heute ein Tagesmenü online. Aktualisiert um ${formatTime(m.generated_at)}.`;
+  } else if (age < 0) {
+    el.innerHTML = `<span class="warn">Vorschau:</span> ${dataDayPhrase()}.`;
+  } else {
+    el.innerHTML = `<span class="warn">Nicht von heute:</span> ${dataDayPhrase()}.`;
+  }
+}
+
+// Zurich wall clock as parts, so the logic doesn't depend on the visitor's time zone
+function zurichNow() {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat("en-US", { timeZone: TZ, weekday: "short", hour: "numeric", hourCycle: "h23" })
+      .formatToParts(new Date())
+      .map((p) => [p.type, p.value])
+  );
+  return { weekday: parts.weekday, hour: Number(parts.hour) };
 }
 
 function isWeekend() {
-  const wd = new Date().toLocaleDateString("en-US", { timeZone: TZ, weekday: "short" });
-  return wd === "Sat" || wd === "Sun";
+  const { weekday } = zurichNow();
+  return weekday === "Sat" || weekday === "Sun";
+}
+
+// How many days old the data is: 0 today, 1 yesterday, -1 tomorrow (e.g. a test run).
+function dataAgeDays() {
+  const toUTC = (iso) => Date.UTC(...iso.split("-").map((n, i) => Number(n) - (i === 1 ? 1 : 0)));
+  return Math.round((toUTC(todayISO()) - toUTC(state.menus.date)) / 86_400_000);
+}
+
+// "Menüs von gestern (Mittwoch, 25. November)" / "Menüs vom Freitag, 27. November" / "Menüs von morgen, …"
+function dataDayPhrase() {
+  const age = dataAgeDays();
+  const day = esc(formatDay(state.menus.date, { weekday: "long", day: "numeric", month: "long" }));
+  if (age === 1) return `Menüs von gestern (${day})`;
+  if (age === -1) return `Menüs von morgen (${day})`;
+  return `Menüs vom ${day}`;
 }
 
 // Fino appears as a sticker beside short notes; the pose matches the situation.
@@ -110,12 +136,26 @@ function finoNote(pose, title, text, extra = "") {
 }
 
 function staleNoteHTML() {
-  const m = state.menus;
-  if (!m || m.date === todayISO()) return "";
-  const day = esc(formatDay(m.date, { weekday: "long", day: "numeric", month: "long" }));
-  return isWeekend()
-    ? finoNote("essen", "Wochenende, Fino hat frei.", `Die meisten Kantinen sind zu. Unten stehen die Menüs von ${day}.`)
-    : finoNote("kochen", "Fino kocht noch.", `Die Menüs von heute kommen an Werktagen kurz nach 5 Uhr. Bis dahin siehst du die von ${day}.`);
+  if (!state.menus) return "";
+  const age = dataAgeDays();
+  if (age === 0) return "";
+  const shown = dataDayPhrase();
+
+  if (age < 0) {
+    return finoNote("servieren", "Fino ist schon bei morgen.",
+      `Unten stehen bereits die ${shown}, nicht die von heute.`);
+  }
+  if (isWeekend()) {
+    return finoNote("essen", "Wochenende, Fino hat frei.",
+      `Die meisten Kantinen haben zu. Unten stehen die ${shown}.`);
+  }
+  // Weekday: before ~7:00 the 5 o'clock update may simply still be running.
+  if (zurichNow().hour < 7) {
+    return finoNote("kochen", "Fino kocht noch.",
+      `Die Menüs von heute kommen kurz nach 5 Uhr. Bis dahin stehen unten die ${shown}.`);
+  }
+  return finoNote("kochen", "Heute fehlen die frischen Menüs.",
+    `Das Update von heute Morgen hat nicht geklappt. Unten stehen die ${shown}. Im Zweifel gilt die Website des Restaurants.`);
 }
 
 function renderFlaps() {
