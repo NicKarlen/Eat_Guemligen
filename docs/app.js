@@ -317,8 +317,10 @@ function moduleHTML(r, { inSheet = false } = {}) {
       )
       .join("")}</ul>`;
   } else {
-    const retry = retryHint(); // while a later run is still due, nothing is final yet
-    const msg = {
+    // Restaurants without a source are never fetched, so there is no later run to wait for.
+    const noSource = entry.status === "no_source" || r.source?.type === "none";
+    const retry = noSource ? "" : retryHint(); // while a later run is still due, nothing is final yet
+    const msg = noSource ? "Veröffentlicht kein Tagesmenü online." : {
       no_menu_today: retry ? "Noch kein Tagesmenü auf der Website." : "Heute kein Tagesmenü auf der Website gefunden.",
       fetch_failed: retry ? "Die Website war bisher nicht erreichbar." : "Die Website war heute Morgen nicht erreichbar.",
       extract_failed: retry ? "Das Menü konnte bisher nicht gelesen werden." : "Das Menü konnte heute nicht gelesen werden.",
