@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-11-27",
-  "weekday": "Freitag",
-  "generated_at": "2026-11-26T19:29:53+01:00",
+  "date": "2026-12-07",
+  "weekday": "Montag",
+  "generated_at": "2026-12-07T06:01:05+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -11,34 +11,35 @@
       ],
       "items": [
         {
-          "name": "Poulet Sweet & Sour",
-          "description": "Mit Basmatireis und gebratenem Wokgemüse mit Sesam",
+          "name": "Spanische Paella",
+          "description": "Safranreis, Erbsen, Karotten, Bohnen, Peperoni, Poulet, Crevetten, Chorizo, Cipolatta",
           "price": "15.50",
           "category": "Favorite",
           "vegi": false
         },
         {
-          "name": "Kebabteller Gümligenpark",
-          "description": "Cocktailsauce, Pommes Frites | Saisonsalat",
-          "price": "19.50",
+          "name": "Burrito",
+          "description": "Rindshuftstroganoff, Langkornreis, Joghurtsauce, Tomaten, Cheddar, Salatstreifen, Mais, Jalapenos. Laktosefrei",
+          "price": "20.50",
           "category": "Chefs Choice",
           "vegi": false
         },
         {
-          "name": "Tofu Sweet & Sour",
-          "description": "Mit Basmatireis und gebratenem Wokgemüse mit Sesam",
+          "name": "Vegi Burrito",
+          "description": "Paneer, Langkornreis, Joghurtsauce, Tomaten, Cheddar, Salatstreifen, Mais, Jalapenos. Vegan, laktosefrei",
           "price": "14.50",
           "category": "Vitality",
           "vegi": true
         },
         {
-          "name": "Herbstliches Salatbuffet",
-          "description": "Mit warmen Beilagen zum Ergänzen; Preis pro 100 g",
+          "name": "Winterliches Salatbuffet",
+          "description": "Mit warmen Beilagen zum Ergänzen. Preis pro 100 g",
           "price": "3.50",
           "category": "Variety",
-          "vegi": false
+          "vegi": true
         }
-      ]
+      ],
+      "checked_at": "2026-12-07T06:01:05+01:00"
     },
     "sv-haco": {
       "status": "ok",
@@ -47,27 +48,35 @@
       ],
       "items": [
         {
-          "name": "The New York Burger",
-          "description": "Schweizer Rindfleisch, Burger Relish, Gurken, Tomaten, Zwiebeln, Salat, Brioche Bun, Pommes Frites",
-          "price": "19.20",
+          "name": "Maguro Don",
+          "description": "Tuna, Sushireis, Gurken-Rettich Salat",
+          "price": "17.90",
           "category": "Vom Chef",
           "vegi": false
         },
         {
-          "name": "Pasta Festival",
-          "description": "Spaghetti, Rindsbolognese oder Tomatensauce, Menüsalat",
+          "name": "Fleischkäse",
+          "description": "Senfsauce, Lyonerkartoffeln, Rosenkohl",
           "price": "13.60",
           "category": "Traditional",
           "vegi": false
         },
         {
-          "name": "Pasta Festival",
-          "description": "Spaghetti, Pesto, Menüsalat",
+          "name": "Gemüsekuchen",
+          "description": "Hausgemachter Gemüsekuchen, Menüsalat",
           "price": "13.60",
           "category": "Vitality",
           "vegi": true
+        },
+        {
+          "name": "Hischpfeffer",
+          "description": "Spätzli, Rotkraut",
+          "price": "2.50",
+          "category": "Market",
+          "vegi": false
         }
-      ]
+      ],
+      "checked_at": "2026-12-07T06:01:05+01:00"
     },
     "coop": {
       "status": "ok",
@@ -76,34 +85,35 @@
       ],
       "items": [
         {
-          "name": "Crispy Tenders",
-          "description": "Mit veganer Sriracha-Mayo, Pilawreis und Bio-Spinat",
+          "name": "Ägyptisches Mesaka'a",
+          "description": "Mit Kichererbsen, Auberginen, Tomaten, Bulgur und Blumenkohlsalat mit Granatapfel",
           "price": "13.95",
-          "category": "Tagesangebot",
-          "vegi": false
+          "category": "Tagesmenü",
+          "vegi": true
         },
         {
-          "name": "Lachs-Goldbutt-Duo",
-          "description": "Auf Cherrytomaten mit Oliven-Fregola Sarda und knackigem Marktsalat",
+          "name": "Schweizer Pouletschenkel",
+          "description": "Mit Rotweinsauce, Pizokel und gebackenem Kürbis",
           "price": "15.95",
-          "category": "Tagesangebot",
+          "category": "Tagesmenü",
           "vegi": false
         },
         {
-          "name": "Penne all'arrabbiata",
-          "description": "Mit Rindshackbällchen",
+          "name": "Schlemmerfilet Bordelaise MSC",
+          "description": "Mit Salzkartoffeln und Tartaresauce",
           "price": "9.95",
-          "category": "Tagesangebot",
+          "category": "Tagesmenü",
           "vegi": false
         },
         {
-          "name": "Paniertes Kalbsschnitzel",
-          "description": "Knusprig & goldbraun, mit Preiselbeersauce und Zitrone, Beilagen nach Wahl",
-          "price": "19.95",
-          "category": "Tagesangebot",
+          "name": "Cheese-Bacon-Wurst",
+          "description": "Grober Senf im Weckglas, Beilagen nach Wahl",
+          "price": "16.95",
+          "category": "Tagesmenü",
           "vegi": false
         }
-      ]
+      ],
+      "checked_at": "2026-12-07T06:01:05+01:00"
     },
     "mattenhof": {
       "status": "ok",
@@ -112,117 +122,121 @@
       ],
       "items": [
         {
-          "name": "Buntbarschfilet",
-          "description": "Alpenkräuter paniert, Blattspinat, Kartoffelfächer",
+          "name": "Berner Käse Schüblig",
+          "description": "Ketchupsauce, Mischgemüse, Bratkartoffeln",
           "price": "19.50",
-          "category": "Fisch",
+          "category": "Fleisch",
           "vegi": false
         },
         {
-          "name": "Bio Risotto mit Feigen & Portwein",
-          "description": "Gebratene Tofuwürfel",
+          "name": "Bio Spaghetti Aglio olio e peperoncino",
+          "description": "Parmesan",
           "price": "18.50",
           "category": "Vegetarisch",
           "vegi": true
         },
         {
-          "name": "Rindsgeschnetzeltes Stroganoff",
-          "description": "Paprikarahmsauce, Spätzli, Pilze, Peperoni, Champignons",
+          "name": "Bio Rindsbraten «Suure Mocke»",
+          "description": "Marktgemüse, Kartoffelstock",
           "price": "31.50",
           "category": "Wochenhit",
           "vegi": false
         }
-      ]
+      ],
+      "checked_at": "2026-12-07T06:01:05+01:00"
     },
     "bonapp": {
       "status": "ok",
       "source_urls": [
-        "https://bonapp.ch/wp-content/uploads/2026/11/Menueplan-EG-Woche-48.pdf",
-        "https://bonapp.ch/wp-content/uploads/2026/11/Menueplan-EG-Woche-49.pdf"
+        "https://bonapp.ch/wp-content/uploads/2026/11/Menueplan-EG-Woche-49.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf"
       ],
       "items": [
         {
-          "name": "Hackbraten an grüner Pfeffersauce",
-          "description": "Kartoffelgratin, Blattspinat",
+          "name": "Frikadellen an Cognac-Rahmsauce",
+          "description": "Weissweinrisotto, Kohlrabi «à la Crème»",
           "price": "14.50",
           "category": "Menu 1",
           "vegi": false
         },
         {
-          "name": "Gemüsepuffer an grüner Pfeffersauce",
-          "description": "Kartoffelgratin, Blattspinat",
+          "name": "Frühlingsrollen Süss-Sauer",
+          "description": "Weissweinrisotto, Mangosalat mit Erdnüssen",
           "price": "13.50",
           "category": "Menu 2",
           "vegi": true
         }
-      ]
+      ],
+      "checked_at": "2026-12-07T06:01:05+01:00"
     },
     "allee-cafe": {
       "status": "ok",
       "source_urls": [
-        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-48-Allee-Cafe.pdf",
-        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-49-Allee-Cafe.pdf"
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-49-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-50-Allee-Cafe.pdf"
       ],
       "items": [
         {
-          "name": "Pochierter Kabeljau",
-          "description": "An Kräuterrahmsauce, Weissweinrisotto, gratinierter Fenchel. Herkunft: China",
+          "name": "Gebackener Fleischkäse",
+          "description": "Schwein, Jus, Kartoffelstock, Rahmspinat",
           "price": "15.50",
           "category": "Menü 1",
           "vegi": false
         },
         {
-          "name": "Waadtländer Saucisson",
-          "description": "Senf, auf Lauchgemüse, Salzkartoffeln",
+          "name": "Poulet Cordon bleu",
+          "description": "Zitrone, Ketchup, Pommes Frites, Rüebli und Erbsli",
           "price": "17.50",
           "category": "Menü 2",
           "vegi": false
         },
         {
-          "name": "Überbackene Kartoffelgnocchi",
-          "description": "Mit Käse an Tomatensauce",
+          "name": "Orecchiette",
+          "description": "Teigwaren an Tomaten-Basilikumsauce",
           "price": "12.50",
           "category": "Menü 3",
           "vegi": true
         }
-      ]
+      ],
+      "checked_at": "2026-12-07T06:01:05+01:00"
     },
     "acappella": {
       "status": "ok",
       "source_urls": [
-        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/23._-_27.11.2026_Wochenkarte_aca..pdf",
-        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/30.-_04.12.2026_Wochenkarte_aca..pdf"
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/30.-_04.12.2026_Wochenkarte_aca..pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/Neu_07._-_11.12.2026_Wochenkarte_aca.pdf"
       ],
       "items": [
         {
-          "name": "Wildbratwurst an Thymianjus",
-          "description": "Polenta & Rotkraut mit Marroni",
+          "name": "Chili con Carne",
+          "description": "Mit Kartoffelwürfeli, Sauerrahm & Maisbrötli",
           "price": "18.50",
           "category": "Teller 1",
           "vegi": false
         },
         {
-          "name": "Truten-Saltimbocca an Marsalajus",
-          "description": "Fregola Sarda-Teigwaren & Broccoli mit Mandeln",
+          "name": "Rehpfeffer Jäger Art",
+          "description": "Mit Spätzli, Rotkraut & Marroni",
           "price": "18.50",
           "category": "Teller 2",
           "vegi": false
         },
         {
-          "name": "Frühlingsrollen süss-sauer",
-          "description": "Gebratener Reis mit Gemüse & Ei",
+          "name": "Spaghetti 5P",
+          "description": "Mit Tomatenrahmsauce, Parmesan, Pfeffer & Flachpetersilie",
           "price": "18.50",
           "category": "Teller 3",
           "vegi": true
         },
         {
-          "name": "Rehgeschnetzeltes",
-          "description": "An Wildrahmsauce mit Preiselbeeren, Spätzli & Herbstgemüse",
-          "price": "42.00",
+          "name": "Gebratenes Kalbssteak",
+          "description": "An Morchelrahmsauce, Butternudeln & Mischgemüse",
+          "price": "38.00",
           "category": "acappella Hit",
           "vegi": false
         }
-      ]
+      ],
+      "checked_at": "2026-12-07T06:01:05+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
