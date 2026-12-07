@@ -23,6 +23,8 @@ There used to be a Django backend; it was deliberately removed. Don't reintroduc
 - Opening hours live in `restaurants.json` (`hours`), maintained by hand with `source` + `checked` date.
   `docs/hours.js` computes today's state in Zurich time (holidays of the canton of Bern, closures). Never
   claim a place is open when we don't know: holidays without `holidays_closed` show "unsicher".
+- `scraper/check_hours.py` updates `hours` weekly and pushes to main unattended (README). Claude only sees
+  pages whose hours text changed; its proposal is validated in `validate_hours()`. Keep that validation strict.
 - UI language is Swiss Standard German (de-CH: "ss" not "ß"), sentence case, prices as `14.50`.
 
 ## When the daily job reports a problem

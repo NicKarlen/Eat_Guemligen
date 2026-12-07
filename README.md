@@ -144,6 +144,26 @@ Logs are in `scraper/logs/<date>.log`; the raw fetched content of the last run i
 If **no** restaurant yields a usable result (e.g. Claude is logged out), the job publishes
 nothing and exits with code 1. The site then shows the last menus and says they aren't from today.
 
+## Weekly opening-hours check
+
+`scraper/check_hours.py` runs once a week (Monday 07:15) and keeps the `hours` blocks in
+`docs/data/restaurants.json` up to date, unattended, like the menu job:
+
+1. It renders each `hours.source` page and keeps only the lines about opening hours, holidays and closures.
+2. It compares them with last week (`scraper/state/hours_snapshots.json`, local). Unchanged pages cost nothing.
+3. Only for changed pages, Claude (`claude -p`, no tools) proposes an updated `hours` block. The proposal is
+   validated strictly (day keys, `HH:MM-HH:MM`, ISO dates); anything invalid is dropped and logged.
+4. Accepted changes are committed and pushed to main (`Öffnungszeiten aktualisiert: …`).
+
+```
+python scraper/check_hours.py             # what the schedule runs
+python scraper/check_hours.py --dry-run   # print what would change, write nothing
+python scraper/check_hours.py --no-git    # update restaurants.json locally, no pull/commit/push
+```
+
+The first run only stores the reference text. To make both jobs never run at the same time, the schedule
+wraps them in `flock /tmp/eat-guemligen.lock`. The check refuses to run if the checkout is not on `main`.
+
 ## Add a restaurant
 
 Add an entry to `docs/data/restaurants.json`:
