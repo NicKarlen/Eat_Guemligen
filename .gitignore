@@ -16,3 +16,6 @@ scraper/logs/
 
 # mascot notes also cover other projects; only the image is needed here
 Maskottchen/*.txt
+
+# local state of the weekly opening-hours check
+scraper/state/

@@ -144,6 +144,26 @@ Logs are in `scraper/logs/<date>.log`; the raw fetched content of the last run i
 If **no** restaurant yields a usable result (e.g. Claude is logged out), the job publishes
 nothing and exits with code 1. The site then shows the last menus and says they aren't from today.
 
+## Weekly opening-hours check
+
+`scraper/check_hours.py` runs once a week (Monday 07:15) and keeps the `hours` blocks in
+`docs/data/restaurants.json` up to date, unattended, like the menu job:
+
+1. It renders each `hours.source` page and keeps only the lines about opening hours, holidays and closures.
+2. It compares them with last week (`scraper/state/hours_snapshots.json`, local). Unchanged pages cost nothing.
+3. Only for changed pages, Claude (`claude -p`, no tools) proposes an updated `hours` block. The proposal is
+   validated strictly (day keys, `HH:MM-HH:MM`, ISO dates); anything invalid is dropped and logged.
+4. Accepted changes are committed and pushed to main (`Öffnungszeiten aktualisiert: …`).
+
+```
+python scraper/check_hours.py             # what the schedule runs
+python scraper/check_hours.py --dry-run   # print what would change, write nothing
+python scraper/check_hours.py --no-git    # update restaurants.json locally, no pull/commit/push
+```
+
+The first run only stores the reference text. To make both jobs never run at the same time, the schedule
+wraps them in `flock /tmp/eat-guemligen.lock`. The check refuses to run if the checkout is not on `main`.
+
 ## Add a restaurant
 
 Add an entry to `docs/data/restaurants.json`:
@@ -165,6 +185,23 @@ Add an entry to `docs/data/restaurants.json`:
   regex, or `strategy: "redirect"` with `urls`), or `none` (listed without menu).
 - `hints`: free-text guidance for Claude about this restaurant's page.
 - `legacy_id`: only for restaurants from the old site, keeps old `?r=<number>` links working.
+- `hours` (optional): opening hours, entered by hand (the job does not touch them). Example:
+
+  ```json
+  "hours": {
+    "lunch": { "mo-fr": ["11:15-13:30"] },
+    "holidays_closed": true,
+    "closures": [{ "from": "2026-12-21", "to": "2026-12-31", "label": "Betriebsferien", "sticker": "Ferien" }],
+    "verified": true,
+    "source": "https://…", "checked": "2026-12-07", "note": "…"
+  }
+  ```
+
+  Use `lunch` for when lunch is served; `open` (general opening hours, e.g. `{ "mo-sa": ["10:30-22:00"] }`)
+  only where there is no separate lunch time or the evening matters. Cafeteria/café hours are left out on
+  purpose: the site is about lunch. Day keys are `mo di mi do fr sa so`, single or as a range. The status line (LED, "Heute zu" sticker,
+  "Heute offen" filter) uses `lunch` if present, else `open`. Public holidays are those of the canton of Bern
+  (`docs/hours.js`); without `holidays_closed` the site says the hours are uncertain on a holiday.
 
 Then test: `python scraper/run_daily.py --no-git --only new-place`.
 
