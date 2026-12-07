@@ -18,15 +18,6 @@
             "11:15-13:30"
           ]
         },
-        "open": {
-          "mo-do": [
-            "07:00-15:30"
-          ],
-          "fr": [
-            "07:00-13:30"
-          ]
-        },
-        "open_label": "Cafeteria",
         "holidays_closed": true,
         "source": "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu",
         "note": "An Feiertagen geschlossen (Personalrestaurant, angenommen).",
@@ -57,12 +48,6 @@
             "11:30-13:00"
           ]
         },
-        "open": {
-          "mo-fr": [
-            "07:00-13:00"
-          ]
-        },
-        "open_label": "Cafeteria",
         "holidays_closed": true,
         "source": "https://giardino.sv-restaurant.ch/",
         "note": "An Feiertagen geschlossen (Personalrestaurant, angenommen).",
@@ -182,15 +167,9 @@
             "11:30-13:30"
           ]
         },
-        "open": {
-          "mo-so": [
-            "09:30-17:00"
-          ]
-        },
-        "open_label": "Café",
         "holidays_closed": true,
         "source": "https://allee-cafe.ch/",
-        "note": "Café an 365 Tagen offen, Mittagsmenüs nur Montag bis Freitag (ohne Feiertage).",
+        "note": "Zmittag nur Montag bis Freitag (ohne Feiertage).",
         "checked": "2026-12-07"
       },
       "source": {

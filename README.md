@@ -170,8 +170,6 @@ Add an entry to `docs/data/restaurants.json`:
   ```json
   "hours": {
     "lunch": { "mo-fr": ["11:15-13:30"] },
-    "open": { "mo-do": ["07:00-15:30"], "fr": ["07:00-13:30"] },
-    "open_label": "Cafeteria",
     "holidays_closed": true,
     "closures": [{ "from": "2026-12-21", "to": "2026-12-31", "label": "Betriebsferien", "sticker": "Ferien" }],
     "verified": true,
@@ -179,7 +177,9 @@ Add an entry to `docs/data/restaurants.json`:
   }
   ```
 
-  Day keys are `mo di mi do fr sa so`, single or as a range. The status line (LED, "Heute zu" sticker,
+  Use `lunch` for when lunch is served; `open` (general opening hours, e.g. `{ "mo-sa": ["10:30-22:00"] }`)
+  only where there is no separate lunch time or the evening matters. Cafeteria/café hours are left out on
+  purpose: the site is about lunch. Day keys are `mo di mi do fr sa so`, single or as a range. The status line (LED, "Heute zu" sticker,
   "Heute offen" filter) uses `lunch` if present, else `open`. Public holidays are those of the canton of Bern
   (`docs/hours.js`); without `holidays_closed` the site says the hours are uncertain on a holiday.
 
