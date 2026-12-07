@@ -71,6 +71,9 @@ Format rules for `hours`:
 - "lunch": when lunch is served. "open": general opening hours, only if there is no separate lunch time or
   the evening matters. Both map day keys ("mo","di","mi","do","fr","sa","so" or ranges like "mo-fr") to
   lists of "HH:MM-HH:MM". Cafeteria/café hours are deliberately left out, don't add them.
+- Use only ONE of "lunch" or "open" when they would overlap (e.g. a restaurant open 11-14 and 18-22 gets only
+  "open"); "lunch" + "open" together only if lunch is a separate, shorter service inside longer opening hours
+  that matter. Never output the same times twice.
 - "holidays_closed": true if the restaurant says it is closed on public holidays.
 - "closures": list of {{"from": "YYYY-MM-DD", "to": "YYYY-MM-DD", "label": "Betriebsferien", "sticker": "optional very short text"}}
   for announced closures (holidays, renovation, ...). Drop closures that ended before today.
