@@ -257,6 +257,41 @@
       }
     },
     {
+      "id": "smashlab",
+      "legacy_id": 12,
+      "name": "SmashLab",
+      "subtitle": "Smash Burger",
+      "website": "https://smash-lab.ch/",
+      "map": {
+        "x": 9.5,
+        "y": 69.8
+      },
+      "hours": {
+        "open": {
+          "mo-do": [
+            "11:30-14:00",
+            "18:00-21:30"
+          ],
+          "fr": [
+            "11:30-14:00",
+            "18:00-22:00"
+          ],
+          "sa": [
+            "12:00-22:00"
+          ],
+          "so": [
+            "12:00-21:00"
+          ]
+        },
+        "source": "https://smash-lab.ch/",
+        "note": "Feste Karte, kein Tagesmenü.",
+        "checked": "2026-12-07"
+      },
+      "source": {
+        "type": "none"
+      }
+    },
+    {
       "id": "shokdee-thai",
       "legacy_id": 6,
       "name": "Shokdee Thai",
