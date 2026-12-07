@@ -1,5 +1,7 @@
 // Zmittag in Gümligen — static frontend, reads data/restaurants.json + data/menus.json.
 
+import { hoursInfo, hoursState, weekRows, formatDate as formatHoursDate } from "./hours.js";
+
 const TZ = "Europe/Zurich";
 const CHEAP = 15;
 const FAV_KEY = "eg:favs";
@@ -58,7 +60,7 @@ async function load() {
     fetch("data/restaurants.json", { cache: "no-cache" }).then((res) => res.json()),
     fetch("data/menus.json", { cache: "no-cache" }).then((res) => (res.ok ? res.json() : null)).catch(() => null),
   ]);
-  state.restaurants = r.restaurants;
+  state.restaurants = r.restaurants.map((x) => ({ ...x, _hours: hoursInfo(x.hours) }));
   state.menus = m;
 }
 
@@ -220,6 +222,69 @@ function renderFlaps() {
   });
 }
 
+// ------------------------------------------------------------------ opening hours
+
+const stateOf = (r) => hoursState(r._hours);
+const closedToday = (r) => Boolean(stateOf(r).closedToday);
+
+// LED + status text, plus a die-cut sticker when the place is closed all day
+function hoursLineHTML(r) {
+  const st = stateOf(r);
+  if (!st.text) return "";
+  const unverified = r.hours?.verified === false ? '<span class="hours-tag" title="Aus einem Verzeichnis, nicht vom Restaurant bestätigt">ohne Gewähr</span>' : "";
+  return `
+    <span class="lamp" data-led="${st.led}" aria-hidden="true"></span>
+    <span class="hours-text">${esc(st.text)}</span>${unverified}
+    ${st.sticker ? `<span class="shut-sticker" aria-hidden="true">${esc(st.sticker)}</span>` : ""}`;
+}
+
+// The week as a little split-flap board, today's column lit
+function hoursBoardHTML(r) {
+  const info = r._hours;
+  const h = r.hours;
+  if (!h) return "";
+  const rows = weekRows(info);
+  const src = safeUrl(h.source);
+  const closures = (h.closures || []).filter((c) => c.to >= todayISO());
+  const board = rows.map((row) => `
+      <div class="board-row">
+        <span class="board-label">${esc(row.label)}</span>
+        <ol class="board-cells">${row.cells.map((c) => `
+          <li class="cell${c.today ? " today" : ""}${c.slots.length ? "" : " shut"}" aria-label="${esc(c.dayLong)}: ${c.slots.length ? c.slots.map((s) => `${s.from} bis ${s.to}`).join(" und ") : "geschlossen"}">
+            <span class="cell-day" aria-hidden="true">${c.day}</span>
+            <span class="cell-flap" aria-hidden="true">${c.slots.length
+              ? c.slots.map((s) => `<span class="slot"><b>${s.from}</b><b>${s.to}</b></span>`).join("")
+              : '<span class="slot zu">zu</span>'}</span>
+          </li>`).join("")}
+        </ol>
+      </div>`).join("");
+  const notes = [
+    ...closures.map((c) => `<p class="board-note"><strong>${esc(c.label)}:</strong> ${c.from > todayISO() ? `${esc(formatHoursDate(c.from))} ` : ""}bis ${esc(formatHoursDate(c.to))}</p>`),
+    h.holidays_closed && !/feiertag/i.test(h.note || "") ? '<p class="board-note">An Feiertagen geschlossen.</p>' : "",
+    h.note ? `<p class="board-note">${esc(h.note)}</p>` : "",
+  ].join("");
+  const checked = h.checked ? `geprüft am ${esc(formatHoursDate(h.checked, { day: "numeric", month: "numeric", year: "numeric" }))}` : "";
+  return `
+    <details class="hours-board">
+      <summary><span class="summary-key">Öffnungszeiten</span><svg class="chev" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 6l4 4 4-4"/></svg></summary>
+      ${board ? `<div class="board">${board}</div>` : h.note ? "" : '<p class="board-note">Öffnungszeiten noch nicht bekannt.</p>'}
+      ${notes}
+      <p class="board-src">${src ? `<a href="${esc(src)}" target="_blank" rel="noopener">Quelle</a>` : "Quelle unbekannt"}${checked ? ` · ${checked}` : ""} · ohne Gewähr</p>
+    </details>`;
+}
+
+// keep LEDs and texts current without re-rendering (keeps open boards open)
+function refreshHours() {
+  for (const el of document.querySelectorAll("[data-hours]")) {
+    const r = state.restaurants.find((x) => x.id === el.dataset.hours);
+    if (r) el.innerHTML = hoursLineHTML(r);
+  }
+  for (const el of document.querySelectorAll("[data-hours-short]")) {
+    const r = state.restaurants.find((x) => x.id === el.dataset.hoursShort);
+    if (r) el.textContent = stateOf(r).short || "";
+  }
+}
+
 // ------------------------------------------------------------------ modules
 
 function moduleHTML(r, { inSheet = false } = {}) {
@@ -262,12 +327,14 @@ function moduleHTML(r, { inSheet = false } = {}) {
   }
 
   return `
-    <article class="plate module${quiet ? " quiet" : ""}" ${inSheet ? "" : `id="r-${r.id}"`} data-id="${r.id}">
+    <article class="plate module${quiet ? " quiet" : ""}${closedToday(r) ? " closed" : ""}" ${inSheet ? "" : `id="r-${r.id}"`} data-id="${r.id}">
       <div class="module-head">
         <h2 class="module-name"><button type="button" data-act="locate" data-id="${r.id}" title="Auf der Karte zeigen">${esc(r.name)}</button>${r.subtitle ? `<span class="module-sub">${esc(r.subtitle)}</span>` : ""}</h2>
         ${tools}
       </div>
+      <p class="hours-line" data-hours="${r.id}">${hoursLineHTML(r)}</p>
       ${body}
+      ${hoursBoardHTML(r)}
     </article>`;
 }
 
@@ -276,11 +343,12 @@ function othersHTML(list) {
   return `
     <aside class="plate module others">
       <h2>Ohne Tagesmenü online</h2>
-      <p>Diese Restaurants veröffentlichen kein Tagesmenü. Ein Blick auf die Website lohnt sich trotzdem.</p>
+      <p>Diese Restaurants veröffentlichen kein Tagesmenü. Antippen für Öffnungszeiten und Website.</p>
       <ul>${list
         .map((r) => {
-          const site = safeUrl(r.website);
-          return `<li><a class="key" href="${esc(site || "#")}" target="_blank" rel="noopener" data-id="${r.id}">${esc(r.name)}</a></li>`;
+          const st = stateOf(r);
+          return `<li><button class="key other" type="button" data-act="open" data-id="${r.id}" title="${esc(st.text)}">
+            <span class="lamp" data-led="${st.led}" aria-hidden="true"></span>${esc(r.name)}<small data-hours-short="${r.id}">${esc(st.short || "")}</small></button></li>`;
         })
         .join("")}</ul>
     </aside>`;
@@ -304,6 +372,7 @@ function renderModules() {
 
   const filtering = state.filters.size > 0;
   let shown = withMenu.filter((r) => !state.filters.has("fav") || state.favs.has(r.id));
+  if (state.filters.has("open")) shown = shown.filter((r) => !closedToday(r));
   if (state.filters.has("vegi") || state.filters.has("cheap")) shown = shown.filter((r) => visibleDishes(entryFor(r.id)).length);
   shown.sort(favFirst);
 
@@ -334,14 +403,15 @@ function renderPins() {
   canvas.querySelectorAll(".pin").forEach((p) => p.remove());
   for (const r of state.restaurants) {
     const has = entryFor(r.id).status === "ok";
+    const shut = closedToday(r);
     const pin = document.createElement("button");
     pin.type = "button";
-    pin.className = `pin${has ? "" : " off"}${r.map.x > 72 ? " flip" : ""}`;
+    pin.className = `pin${has ? "" : " off"}${shut ? " shut" : ""}${r.map.x > 72 ? " flip" : ""}`;
     pin.style.left = `${r.map.x}%`;
     pin.style.top = `${r.map.y}%`;
     pin.dataset.id = r.id;
-    pin.setAttribute("aria-label", `${r.name}${has ? "" : ", kein Tagesmenü"}`);
-    pin.innerHTML = `<span class="pin-dot" aria-hidden="true"></span><span class="pin-label">${esc(r.pin || r.name)}</span>`;
+    pin.setAttribute("aria-label", `${r.name}${has ? "" : ", kein Tagesmenü"}${shut ? ", heute geschlossen" : ""}`);
+    pin.innerHTML = `<span class="pin-dot" aria-hidden="true"></span><span class="pin-label">${esc(r.pin || r.name)}${shut ? '<span class="pin-zu">zu</span>' : ""}</span>`;
     canvas.appendChild(pin);
   }
 }
@@ -520,6 +590,10 @@ function bindEvents() {
     const { act, id } = t.dataset;
     if (act === "fav") toggleFav(id);
     else if (act === "share") share(id, t);
+    else if (act === "open") {
+      setActivePin(id);
+      openSheet(id);
+    }
     else if (act === "locate") {
       closeSheet();
       selectRestaurant(id, { from: "list" });
@@ -587,6 +661,16 @@ async function main() {
   renderStatus();
   renderPins();
   renderModules();
+  // LEDs follow the clock; a full re-render only when a place opens or closes for the day
+  let shutKey = state.restaurants.map(closedToday).join();
+  setInterval(() => {
+    const k = state.restaurants.map(closedToday).join();
+    if (k !== shutKey) {
+      shutKey = k;
+      renderPins();
+      renderModules();
+    } else refreshHours();
+  }, 30_000);
   const img = $("#canvas img");
   const ready = () => {
     setZoom(1);

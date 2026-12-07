@@ -1,5 +1,5 @@
 {
-  "_comment": "Single source of truth for restaurants. The website reads name/pin (optional short map label)/website/map; the scraper reads source. map.x / map.y are percentages (0-100) on docs/assets/map.jpg. source.type: html | pdf | none. legacy_id keeps old share links (?r=<number>) working. priority (optional, lower = higher up) pins a restaurant to the top of the list by default; the user's Merkliste still comes first.",
+  "_comment": "Single source of truth for restaurants. The website reads name/pin (optional short map label)/website/map; the scraper reads source. map.x / map.y are percentages (0-100) on docs/assets/map.jpg. source.type: html | pdf | none. legacy_id keeps old share links (?r=<number>) working. priority (optional, lower = higher up) pins a restaurant to the top of the list by default; the user's Merkliste still comes first. hours (optional): lunch/open map day ranges (mo, di, mi, do, fr, sa, so, e.g. \"mo-fr\") to \"HH:MM-HH:MM\" lists; the status uses lunch if present, else open. holidays_closed: closed on public holidays (Kanton Bern). closures: date ranges (from/to inclusive, label, optional short sticker text). verified: false if the hours come from a directory instead of the restaurant.",
   "restaurants": [
     {
       "id": "sv-ubs",
@@ -11,6 +11,26 @@
       "map": {
         "x": 8,
         "y": 27
+      },
+      "hours": {
+        "lunch": {
+          "mo-fr": [
+            "11:15-13:30"
+          ]
+        },
+        "open": {
+          "mo-do": [
+            "07:00-15:30"
+          ],
+          "fr": [
+            "07:00-13:30"
+          ]
+        },
+        "open_label": "Cafeteria",
+        "holidays_closed": true,
+        "source": "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu",
+        "note": "An Feiertagen geschlossen (Personalrestaurant, angenommen).",
+        "checked": "2026-12-07"
       },
       "source": {
         "type": "html",
@@ -31,6 +51,23 @@
         "x": 53,
         "y": 64.5
       },
+      "hours": {
+        "lunch": {
+          "mo-fr": [
+            "11:30-13:00"
+          ]
+        },
+        "open": {
+          "mo-fr": [
+            "07:00-13:00"
+          ]
+        },
+        "open_label": "Cafeteria",
+        "holidays_closed": true,
+        "source": "https://giardino.sv-restaurant.ch/",
+        "note": "An Feiertagen geschlossen (Personalrestaurant, angenommen).",
+        "checked": "2026-12-07"
+      },
       "source": {
         "type": "html",
         "url": "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC",
@@ -48,6 +85,22 @@
         "x": 11,
         "y": 54
       },
+      "hours": {
+        "open": {
+          "mo-do": [
+            "07:30-19:00"
+          ],
+          "fr": [
+            "07:30-21:00"
+          ],
+          "sa": [
+            "07:30-17:00"
+          ]
+        },
+        "source": "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html",
+        "note": "Spezialöffnungszeiten (Feiertage) stehen auf der Coop-Website.",
+        "checked": "2026-12-07"
+      },
       "source": {
         "type": "html",
         "url": "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html",
@@ -63,6 +116,23 @@
       "map": {
         "x": 25.5,
         "y": 33
+      },
+      "hours": {
+        "open": {
+          "mo-fr": [
+            "08:00-16:00"
+          ]
+        },
+        "holidays_closed": true,
+        "closures": [
+          {
+            "from": "2026-12-21",
+            "to": "2026-12-31",
+            "label": "Betriebsferien"
+          }
+        ],
+        "source": "https://www.restaurant-mattenhof.ch/kontakt/",
+        "checked": "2026-12-07"
       },
       "source": {
         "type": "html",
@@ -80,6 +150,15 @@
         "x": 23,
         "y": 12
       },
+      "hours": {
+        "open": {
+          "mo-fr": [
+            "11:00-14:00"
+          ]
+        },
+        "source": "https://bonapp.ch/",
+        "checked": "2026-12-07"
+      },
       "source": {
         "type": "pdf",
         "strategy": "keyword",
@@ -96,6 +175,23 @@
       "map": {
         "x": 85,
         "y": 94
+      },
+      "hours": {
+        "lunch": {
+          "mo-fr": [
+            "11:30-13:30"
+          ]
+        },
+        "open": {
+          "mo-so": [
+            "09:30-17:00"
+          ]
+        },
+        "open_label": "Café",
+        "holidays_closed": true,
+        "source": "https://allee-cafe.ch/",
+        "note": "Café an 365 Tagen offen, Mittagsmenüs nur Montag bis Freitag (ohne Feiertage).",
+        "checked": "2026-12-07"
       },
       "source": {
         "type": "pdf",
@@ -116,6 +212,16 @@
         "x": 96,
         "y": 70
       },
+      "hours": {
+        "open": {
+          "mo-fr": [
+            "11:30-14:00"
+          ]
+        },
+        "source": "https://www.restaurant-acappella.ch/",
+        "note": "Ab Januar 2027 zusätzlich jeden letzten Freitag im Monat abends (ohne Juli und Dezember).",
+        "checked": "2026-12-07"
+      },
       "source": {
         "type": "pdf",
         "strategy": "keyword",
@@ -133,6 +239,16 @@
         "x": 28,
         "y": 55
       },
+      "hours": {
+        "lunch": {
+          "di-fr": [
+            "11:00-14:00"
+          ]
+        },
+        "source": "https://www.sunan-thai.ch/",
+        "note": "Abendzeiten stehen nicht auf der Website.",
+        "checked": "2026-12-07"
+      },
       "source": {
         "type": "none"
       }
@@ -145,6 +261,17 @@
       "map": {
         "x": 7.3,
         "y": 70.5
+      },
+      "hours": {
+        "open": {
+          "mo-sa": [
+            "10:30-22:00"
+          ]
+        },
+        "verified": false,
+        "source": "https://www.swipein.restaurant/de/restaurant/bas-take-away-foodkurier-muri-bei-bern-bern",
+        "note": "Aus einem Verzeichnis, nicht vom Restaurant bestätigt.",
+        "checked": "2026-12-07"
       },
       "source": {
         "type": "none"
@@ -159,6 +286,27 @@
         "x": 23.5,
         "y": 47.5
       },
+      "hours": {
+        "lunch": {
+          "mo-fr": [
+            "11:00-14:00"
+          ]
+        },
+        "open": {
+          "mo": [
+            "11:00-14:00"
+          ],
+          "di-fr": [
+            "11:00-14:00",
+            "18:00-22:00"
+          ],
+          "sa": [
+            "18:00-22:00"
+          ]
+        },
+        "source": "http://www.thai-shokdee.ch/",
+        "checked": "2026-12-07"
+      },
       "source": {
         "type": "none"
       }
@@ -171,6 +319,19 @@
       "map": {
         "x": 21,
         "y": 49
+      },
+      "hours": {
+        "closures": [
+          {
+            "from": "2026-12-07",
+            "to": "2027-01-03",
+            "label": "Geschlossen",
+            "sticker": "Neustart 4.1."
+          }
+        ],
+        "source": "https://www.vennerstoeckli.ch/",
+        "note": "Neustart am 4. Januar 2027 mit neuen Gastgebern, Öffnungszeiten noch nicht bekannt.",
+        "checked": "2026-12-07"
       },
       "source": {
         "type": "none"

@@ -165,6 +165,23 @@ Add an entry to `docs/data/restaurants.json`:
   regex, or `strategy: "redirect"` with `urls`), or `none` (listed without menu).
 - `hints`: free-text guidance for Claude about this restaurant's page.
 - `legacy_id`: only for restaurants from the old site, keeps old `?r=<number>` links working.
+- `hours` (optional): opening hours, entered by hand (the job does not touch them). Example:
+
+  ```json
+  "hours": {
+    "lunch": { "mo-fr": ["11:15-13:30"] },
+    "open": { "mo-do": ["07:00-15:30"], "fr": ["07:00-13:30"] },
+    "open_label": "Cafeteria",
+    "holidays_closed": true,
+    "closures": [{ "from": "2026-12-21", "to": "2026-12-31", "label": "Betriebsferien", "sticker": "Ferien" }],
+    "verified": true,
+    "source": "https://…", "checked": "2026-12-07", "note": "…"
+  }
+  ```
+
+  Day keys are `mo di mi do fr sa so`, single or as a range. The status line (LED, "Heute zu" sticker,
+  "Heute offen" filter) uses `lunch` if present, else `open`. Public holidays are those of the canton of Bern
+  (`docs/hours.js`); without `holidays_closed` the site says the hours are uncertain on a holiday.
 
 Then test: `python scraper/run_daily.py --no-git --only new-place`.
 

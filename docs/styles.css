@@ -591,6 +591,204 @@ a { color: inherit; }
 }
 @keyframes rise { from { transform: translateY(40%); opacity: 0; } }
 
+/* ---------------------------------------------------------------- opening hours */
+
+/* status line: an LED like on the keys, lit while the place is open */
+.hours-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin: 6px 0 0;
+  min-height: 1.2em;
+  font-size: .86rem;
+  font-weight: 550;
+  font-variation-settings: "wdth" 88;
+  color: var(--muted);
+}
+.hours-line:empty { display: none; }
+.lamp {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #a3a3b8;
+  box-shadow: inset 0 1px 1px rgb(0 0 0 / .35);
+}
+.lamp[data-led="on"],
+.lamp[data-led="blink"] {
+  background: var(--signal);
+  box-shadow: 0 0 6px 1px rgb(255 90 31 / .7);
+}
+.lamp[data-led="blink"] { animation: lamp-blink 1.1s steps(1, end) infinite; }
+.lamp[data-led="dim"] {
+  background: color-mix(in srgb, var(--signal) 28%, var(--plate));
+  box-shadow: inset 0 0 0 1.5px var(--signal);
+}
+@keyframes lamp-blink { 50% { background: #a3a3b8; box-shadow: inset 0 1px 1px rgb(0 0 0 / .35); } }
+.hours-line:has(.lamp[data-led="on"], .lamp[data-led="blink"]) .hours-text { color: var(--ink); }
+.hours-tag {
+  padding: 0 5px;
+  border: 1px solid var(--plate-edge);
+  border-radius: 3px;
+  font-size: .7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+/* "Heute zu": a die-cut vinyl sticker, same language as Fino's stickers */
+.module { position: relative; }
+.shut-sticker {
+  /* slapped onto the top edge of the plate, left of the tool keys */
+  position: absolute;
+  z-index: 2;
+  top: -21px;
+  right: 168px;
+  padding: 3px 10px 4px;
+  rotate: -3.5deg;
+  font-size: .78rem;
+  font-weight: 800;
+  font-variation-settings: "wdth" 110;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  white-space: nowrap;
+  color: var(--flap-ink);
+  background: var(--ink);
+  border: 3px solid #fff;
+  border-radius: 6px;
+  filter: drop-shadow(0 2px 0 rgb(29 29 75 / .28));
+}
+@media (prefers-color-scheme: dark) {
+  .shut-sticker { color: #1d1d4b; background: var(--lavender); border-color: #f3f3fa; filter: drop-shadow(0 2px 0 rgb(0 0 0 / .5)); }
+}
+.module.closed .module-name button { color: var(--muted); }
+@media (max-width: 900px) { .shut-sticker { right: 150px; } }
+
+/* week board: a small split-flap board, opening time on the upper flap, closing time on the lower */
+.hours-board {
+  margin-top: 12px;
+  border-top: 1px dashed var(--plate-edge);
+}
+.hours-board summary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 0 0;
+  list-style: none;
+  cursor: pointer;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 650;
+  font-variation-settings: "wdth" 88;
+  text-transform: uppercase;
+  letter-spacing: .07em;
+  -webkit-tap-highlight-color: transparent;
+}
+.hours-board summary::-webkit-details-marker { display: none; }
+.hours-board summary:hover { color: var(--ink); }
+.chev { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: rotate 120ms; }
+.hours-board[open] .chev { rotate: 180deg; }
+
+.board { display: grid; gap: 10px; margin-top: 10px; }
+.board-label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: .72rem;
+  font-weight: 650;
+  font-variation-settings: "wdth" 85;
+  color: var(--muted);
+}
+.board-cells {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+  margin: 0;
+  padding: 6px;
+  list-style: none;
+  border-radius: var(--r-plate);
+  background: var(--housing-dark);
+  box-shadow: inset 0 1px 2px rgb(0 0 0 / .25), 0 1px 0 rgb(255 255 255 / .5);
+}
+.cell { display: grid; grid-template-rows: auto 1fr; gap: 4px; min-width: 0; text-align: center; }
+.cell-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-size: .72rem;
+  font-weight: 700;
+  font-variation-settings: "wdth" 90;
+  color: var(--ink);
+}
+.cell.today .cell-day { color: var(--signal-ink); }
+.cell.today .cell-day::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--signal);
+  box-shadow: 0 0 5px 1px rgb(255 90 31 / .7);
+}
+.cell-flap { display: grid; gap: 2px; align-content: start; }
+.slot {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  min-height: 2.9em;
+  font-size: clamp(.66rem, .6rem + .25vw, .8rem);
+  font-weight: 650;
+  font-variation-settings: "wdth" 72;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  color: var(--flap-ink);
+  background: linear-gradient(var(--flap) 0 49%, #08081c 49% 51%, color-mix(in srgb, var(--flap) 82%, #fff) 51%);
+  border-radius: 3px;
+  box-shadow: 0 1px 0 rgb(0 0 0 / .4);
+}
+.slot b { display: grid; place-items: center; font-weight: inherit; }
+.slot.zu {
+  place-items: center;
+  grid-template-rows: 1fr;
+  color: color-mix(in srgb, var(--flap-ink) 70%, transparent);
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  background: linear-gradient(color-mix(in srgb, var(--flap) 55%, var(--housing-dark)) 0 49%, #08081c55 49% 51%, color-mix(in srgb, var(--flap) 45%, var(--housing-dark)) 51%);
+}
+.cell.today .slot { box-shadow: 0 0 0 2px var(--signal), 0 0 10px rgb(255 90 31 / .45); }
+.board-note { margin: 8px 0 0; font-size: .84rem; color: var(--muted); }
+.board-note strong { color: var(--ink); }
+.board-src { margin: 8px 0 0; font-size: .76rem; color: var(--muted); font-variation-settings: "wdth" 85; }
+.board-src a { color: inherit; text-underline-offset: 2px; }
+
+/* restaurants without online menu: LED + short state inside the key */
+.others .key.other { min-height: 38px; padding: 0 12px; font-size: .9rem; --depth: 3px; gap: 7px; }
+.others .key.other small {
+  font-size: .74rem;
+  font-weight: 550;
+  font-variation-settings: "wdth" 82;
+  color: var(--muted);
+}
+.others .key.other small:empty { display: none; }
+
+/* map: closed today */
+.pin.shut .pin-dot {
+  background: var(--screen);
+  border-color: #7f8aa3;
+  box-shadow: none;
+}
+.pin-zu {
+  margin-left: 6px;
+  padding: 0 4px;
+  border-radius: 3px;
+  background: #f3f3fa;
+  color: #1d1d4b;
+  font-size: .68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+}
+
 @media (max-width: 900px) {
   .housing { padding-bottom: calc(96px + env(safe-area-inset-bottom)); }
   .deck { grid-template-columns: minmax(0, 1fr); }
