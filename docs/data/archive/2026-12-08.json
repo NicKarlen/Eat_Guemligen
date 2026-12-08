@@ -1,0 +1,265 @@
+{
+  "schema": 2,
+  "date": "2026-12-08",
+  "weekday": "Dienstag",
+  "generated_at": "2026-12-08T06:01:06+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "items": [
+        {
+          "name": "Grossmutter's Hackbraten",
+          "description": "Rotweinsauce, Kartoffelstock, Zucchetti, Wirz",
+          "price": "15.50",
+          "category": "Favorite",
+          "vegi": false
+        },
+        {
+          "name": "Fondue Chinoises à discrétion",
+          "description": "Am Pizza Counter, nur auf Vorbestellung",
+          "price": "",
+          "category": "Chefs Choice",
+          "vegi": false
+        },
+        {
+          "name": "Wurzelgemüse-Rösti",
+          "description": "Spiegelei, Röstzwiebeln",
+          "price": "14.50",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Winterliches Salatbuffet",
+          "description": "Mit warmen Beilagen zum Ergänzen, Preis pro 100 g",
+          "price": "3.50",
+          "category": "Variety",
+          "vegi": true
+        },
+        {
+          "name": "Fondue Chinoises à discrétion",
+          "description": "Rind, Poulet, Kalb, Crevetten, Dipsaucen, Reis, Pommes Frites, Broccoli, Champignons, Ananas",
+          "price": "38.00",
+          "category": "Pasta/Pizza",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-08T06:01:06+01:00"
+    },
+    "sv-haco": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "items": [
+        {
+          "name": "Maguro Don",
+          "description": "Tuna, Sushireis, Gurken-Rettich Salat. Laktosefrei",
+          "price": "17.90",
+          "category": "Vom Chef",
+          "vegi": false
+        },
+        {
+          "name": "Tortelloni di Manzo",
+          "description": "Tomatensauce, Reibkäse, Menüsalat",
+          "price": "13.60",
+          "category": "Traditional",
+          "vegi": false
+        },
+        {
+          "name": "Linsen-Gulasch",
+          "description": "Wurzelgemüse, veganer Creme Fraiche, Purpur Weizen. Laktosefrei",
+          "price": "13.60",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Chicken Jalfrezi",
+          "description": "Wildreis, Lauch a la Creme",
+          "price": "2.50",
+          "category": "Market",
+          "vegi": false
+        }
+      ],
+      "note": "Market price of CHF 2.50 looks like a per-component/side price, possibly incomplete.",
+      "checked_at": "2026-12-08T06:01:06+01:00"
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Veganes Geschnetzeltes andalusisch",
+          "description": "An andalusischer Sauce mit Bäckerin-Kartoffeln und knackigem Marktsalat",
+          "price": "13.95",
+          "category": "Tagesangebot",
+          "vegi": true
+        },
+        {
+          "name": "Crevetten-Kokosnuss-Pfanne",
+          "description": "Mit Trockenreis und Spinat mit Peperoni",
+          "price": "15.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Schlemmerfilet Bordelaise MSC",
+          "description": "Mit Salzkartoffeln und Tartaresauce",
+          "price": "9.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Cordon bleu Säntis 200g",
+          "description": "Mit Mostbröckli und Appenzellerkäse, Ketchup im Weckglas, Beilagen nach Wahl",
+          "price": "19.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-08T06:01:06+01:00"
+    },
+    "mattenhof": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "items": [
+        {
+          "name": "Pouletschenkelragout mit Quitten",
+          "description": "Palmkohl, Bio Polenta",
+          "price": "19.50",
+          "category": "Fleisch",
+          "vegi": false
+        },
+        {
+          "name": "Pilz Wellington mit Spinat",
+          "description": "Safransauce, Karotten",
+          "price": "18.50",
+          "category": "Vegetarisch",
+          "vegi": true
+        },
+        {
+          "name": "Bio Rindsbraten „Suure Mocke“",
+          "description": "Marktgemüse, Kartoffelstock",
+          "price": "31.50",
+          "category": "Wochenhit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-08T06:01:06+01:00"
+    },
+    "bonapp": {
+      "status": "ok",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/11/Menueplan-EG-Woche-49.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf"
+      ],
+      "items": [
+        {
+          "name": "Schweinspiccata",
+          "description": "Tomatenspaghetti, italienischer Blattsalat",
+          "price": "14.50",
+          "category": "Menu 1",
+          "vegi": false
+        },
+        {
+          "name": "Kürbis-Piccata",
+          "description": "Tomatenspaghetti, italienischer Blattsalat",
+          "price": "13.50",
+          "category": "Menu 2",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-08T06:01:06+01:00"
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-50-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-51-Allee-Cafe.pdf"
+      ],
+      "items": [
+        {
+          "name": "Pouletragout Stroganoff",
+          "description": "Spiralen Teigwaren, gelbe Bohnen",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "Schweins Cordon bleu",
+          "description": "Zitrone, Ketchup, Pommes Frites, Rüebli und Erbsli",
+          "price": "17.50",
+          "category": "Menü 2",
+          "vegi": false
+        },
+        {
+          "name": "Spinatkuchen mit Feta und Pinienkernen",
+          "description": "2 Stück, Salattellerli",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-08T06:01:06+01:00"
+    },
+    "acappella": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/Neu_07._-_11.12.2026_Wochenkarte_aca.pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/14._-_18.12.2026_Wochenkarte_aca.pdf"
+      ],
+      "items": [
+        {
+          "name": "Chili con Carne",
+          "description": "Mit Kartoffelwürfeli, Sauerrahm & Maisbrötli",
+          "price": "18.50",
+          "category": "Teller 1",
+          "vegi": false
+        },
+        {
+          "name": "Rehpfeffer Jäger Art",
+          "description": "Mit Spätzli, Rotkraut & Marroni",
+          "price": "18.50",
+          "category": "Teller 2",
+          "vegi": false
+        },
+        {
+          "name": "Spaghetti 5P",
+          "description": "Mit Tomatenrahmsauce, Parmesan, Pfeffer & Flachpetersilie",
+          "price": "18.50",
+          "category": "Teller 3",
+          "vegi": true
+        },
+        {
+          "name": "Gebratenes Kalbssteak",
+          "description": "An Morchelrahmsauce, Butternudeln & Mischgemüse",
+          "price": "38.00",
+          "category": "acappella Hit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-08T06:01:06+01:00"
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "smashlab": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}
