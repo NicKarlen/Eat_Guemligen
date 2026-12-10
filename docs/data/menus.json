@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-12-09",
-  "weekday": "Mittwoch",
-  "generated_at": "2026-12-09T06:01:04+01:00",
+  "date": "2026-12-10",
+  "weekday": "Donnerstag",
+  "generated_at": "2026-12-10T06:01:05+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -11,36 +11,35 @@
       ],
       "items": [
         {
-          "name": "Poulet Cordon Bleu",
-          "description": "Zitronenschnitz, Pommes Allumettes, Lauch, Karotten, Pfälzer, Rahmsauce",
+          "name": "Gulasch «Ungarische Art»",
+          "description": "Eierspätzli, Wurzelgemüse",
           "price": "15.50",
           "category": "Favorite",
           "vegi": false
         },
         {
-          "name": "Fondue Chinoises à discrétion",
-          "description": "Am Pizza Counter, nur auf Vorbestellung",
-          "price": "",
+          "name": "Roastbeefteller Gümligenpark",
+          "description": "Hausgemachte Tartarsauce, Pommes frites, Märitsalat",
+          "price": "22.50",
           "category": "Chefs Choice",
           "vegi": false
         },
         {
-          "name": "Teriyaki Ramen Noodles",
-          "description": "Tofu, Chinakohl, Pak Choi, Mais, Frühlingszwiebeln, Karotten, Shimejipilze",
+          "name": "Kichererbsen-Linsen-Gemüsecurry",
+          "description": "Rote Currysauce, Zartweizen, Cashewnüsse, Saisonsalat",
           "price": "14.50",
           "category": "Vitality",
           "vegi": true
         },
         {
           "name": "Winterliches Salatbuffet",
-          "description": "Mit warmen Beilagen zum Ergänzen, Preis pro 100 g",
+          "description": "Mit warmen Beilagen zum Ergänzen",
           "price": "3.50",
           "category": "Variety",
           "vegi": true
         }
       ],
-      "note": "Fondue Chinoises is also listed under Pasta/Pizza (CHF 38) with Rind, Poulet, Kalb, Crevetten; listed once here.",
-      "checked_at": "2026-12-09T06:01:04+01:00"
+      "checked_at": "2026-12-10T06:01:05+01:00"
     },
     "sv-haco": {
       "status": "ok",
@@ -49,28 +48,35 @@
       ],
       "items": [
         {
-          "name": "Bärner Mattehof Cordon bleu",
-          "description": "Gefüllt mit Schinken und Käse, Ketchup, Zitronenschnitz, Pommes Frites, Menüsalat",
-          "price": "19.50",
+          "name": "Katsu Chicken Bowl",
+          "description": "Teriyaki Sauce, Katsu Chicken, Basmatireis, Cipolotti, Weisskabis, Edamame, Sesam. Laktosefrei",
+          "price": "17.50",
           "category": "Vom Chef",
           "vegi": false
         },
         {
-          "name": "Seelachsfilet paniert",
-          "description": "Aioli, Salzkartoffeln, Rahmspinat",
+          "name": "Nasi Goreng",
+          "description": "Poulet, Gemüse, Sojasauce, Curry, Reis | Menüsalat. Glutenfrei",
           "price": "13.60",
           "category": "Traditional",
           "vegi": false
         },
         {
-          "name": "Spätzli Pfanne",
-          "description": "Bechamel, Käse, Röstzwiebeln, Menüsalat",
+          "name": "Spaghetti Napoli",
+          "description": "Tomatensauce, Reibkäse | Menüsalat",
           "price": "13.60",
           "category": "Vitality",
           "vegi": true
+        },
+        {
+          "name": "Gnocci al Forno",
+          "description": "",
+          "price": "2.50",
+          "category": "Market",
+          "vegi": false
         }
       ],
-      "checked_at": "2026-12-09T06:01:04+01:00"
+      "checked_at": "2026-12-10T06:01:05+01:00"
     },
     "coop": {
       "status": "ok",
@@ -79,35 +85,28 @@
       ],
       "items": [
         {
-          "name": "Gebackener Camembertli-Käse",
-          "description": "Mit Honig auf Randenhirse mit Bio-Bohnen und Kürbis-Apfel-Chutney",
+          "name": "Selleriepiccata mit Spaghetti",
+          "description": "Tomatensauce und Broccoli mit Mandeln",
           "price": "13.95",
-          "category": "Tagesmenü",
+          "category": "Tagesangebot",
           "vegi": true
         },
         {
-          "name": "Schweinshaxe Gremolata",
-          "description": "Mit Knöpfli und zweifarbigen Rüebli",
+          "name": "Slow Cooked Spare Ribs",
+          "description": "Honig-Glaze, BBQ-Sauce, Smashed-Potatoes und Maiskolben",
           "price": "15.95",
-          "category": "Tagesmenü",
+          "category": "Tagesangebot",
           "vegi": false
         },
         {
-          "name": "Schlemmerfilet Bordelaise MSC",
-          "description": "Mit Salzkartoffeln und Tartaresauce",
+          "name": "Chili con carne",
+          "description": "Reis und Sour Cream",
           "price": "9.95",
-          "category": "Tagesmenü",
-          "vegi": false
-        },
-        {
-          "name": "Schweizer Raclette-Burger",
-          "description": "Mit Rindfleisch und Raclette-Käse, Beilagen nach Wahl",
-          "price": "18.95",
-          "category": "Tagesmenü",
+          "category": "Tagesangebot",
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-09T06:01:04+01:00"
+      "checked_at": "2026-12-10T06:01:05+01:00"
     },
     "mattenhof": {
       "status": "ok",
@@ -116,52 +115,52 @@
       ],
       "items": [
         {
-          "name": "Hackfleischbällchen",
-          "description": "Erdnuss-Sojasauce, gebratene Gemüse-Weizennudeln",
+          "name": "Schweinsschnitzel an Pilzrahmsauce",
+          "description": "Bio Tagliatelle, Pfirsich mit Rahm",
           "price": "19.50",
           "category": "Fleisch",
           "vegi": false
         },
         {
-          "name": "Panierter roter Brüsseler",
-          "description": "Rosmarinkartoffeln, Karotten",
+          "name": "Gersten-Sauerkraut Risotto",
+          "description": "Apfel, Hüttenkäse",
           "price": "18.50",
           "category": "Vegetarisch",
           "vegi": true
         },
         {
-          "name": "Bio Rindsbraten «Suure Mocke»",
+          "name": "Bio Rindsbraten „Suure Mocke“",
           "description": "Marktgemüse, Kartoffelstock",
           "price": "31.50",
           "category": "Wochenhit",
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-09T06:01:04+01:00"
+      "checked_at": "2026-12-10T06:01:05+01:00"
     },
     "bonapp": {
       "status": "ok",
       "source_urls": [
-        "https://bonapp.ch/wp-content/uploads/2026/11/Menueplan-EG-Woche-49.pdf",
-        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf"
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf"
       ],
       "items": [
         {
-          "name": "Kalbsgeschnetzeltes «Zürcher Art»",
-          "description": "Butterrösti, Wurzelgemüse",
+          "name": "Überbackener Rindshamburger mit Jus",
+          "description": "Penne, Peperonata",
           "price": "14.50",
           "category": "Menu 1",
           "vegi": false
         },
         {
-          "name": "Linseneintopf mit Kräuterseitlingen",
-          "description": "Butterrösti, Wurzelgemüse",
+          "name": "Walliser Käseschnitte",
+          "description": "Mit Tomate und Spiegelei, Gemüsepickles, Blattsalat",
           "price": "13.50",
           "category": "Menu 2",
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-09T06:01:04+01:00"
+      "checked_at": "2026-12-10T06:01:05+01:00"
     },
     "allee-cafe": {
       "status": "ok",
@@ -171,8 +170,8 @@
       ],
       "items": [
         {
-          "name": "Kaninchenschenkel Tessiner Art",
-          "description": "Eblysotto, geschmorter Kürbis. Kaninchen aus Ungarn",
+          "name": "Berner Platte mit Senf",
+          "description": "Rippli, Speck, Siedfleisch, Salzkartoffeln, Sauerkraut",
           "price": "15.50",
           "category": "Menü 1",
           "vegi": false
@@ -185,15 +184,15 @@
           "vegi": false
         },
         {
-          "name": "Nasi Goreng mit Tofu",
-          "description": "",
+          "name": "Gefüllte Teigwaren",
+          "description": "An Gorgonzola-Baumnusssauce",
           "price": "12.50",
           "category": "Menü 3",
           "vegi": true
         }
       ],
       "note": "Menüsalat und Suppe im Preis inbegriffen.",
-      "checked_at": "2026-12-09T06:01:04+01:00"
+      "checked_at": "2026-12-10T06:01:05+01:00"
     },
     "acappella": {
       "status": "ok",
@@ -227,11 +226,11 @@
           "name": "Gebratenes Kalbssteak",
           "description": "An Morchelrahmsauce, Butternudeln & Mischgemüse",
           "price": "38.00",
-          "category": "acappella Hit",
+          "category": "Hit 1",
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-09T06:01:04+01:00"
+      "checked_at": "2026-12-10T06:01:05+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
