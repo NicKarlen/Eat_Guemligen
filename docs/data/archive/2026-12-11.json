@@ -1,0 +1,250 @@
+{
+  "schema": 2,
+  "date": "2026-12-11",
+  "weekday": "Freitag",
+  "generated_at": "2026-12-11T06:01:05+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "items": [
+        {
+          "name": "The \"Red Nosed Beef\" Burger",
+          "description": "Rindsburger, Brioche Bun, Bacon, Salatgurke, Zwiebeln, Preiselbeermayo, Lattichsalat, Twister Fries | Menüsalat",
+          "price": "15.50",
+          "category": "Favorite",
+          "vegi": false
+        },
+        {
+          "name": "Moules e frites",
+          "description": "Miesmuscheln, Kräuter-Weissweinsud, Pommes Frites | Marktsalat. Glutenfrei",
+          "price": "18.50",
+          "category": "Chefs Choice",
+          "vegi": false
+        },
+        {
+          "name": "The \"Red Nosed Vegi\" Burger",
+          "description": "Quinoa-Chiliburger, Brioche Bun, Salatgurke, Zwiebeln, Preiselbeermayo, Lattichsalat, Twister Fries | Menüsalat",
+          "price": "14.50",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Winterliches Salatbuffet",
+          "description": "Mit warmen Beilagen zum Ergänzen",
+          "price": "3.50",
+          "category": "Variety",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-11T06:01:05+01:00"
+    },
+    "sv-haco": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "items": [
+        {
+          "name": "The Pulled Beef Burger",
+          "description": "Rindfleisch, pikante Barbequesauce, Coleslaw, Apfelringe, Brioche Bun, knusprige Pommes frites",
+          "price": "19.20",
+          "category": "Vom Chef",
+          "vegi": false
+        },
+        {
+          "name": "Mac and Cheese mit Speck",
+          "description": "Maccaroni-Käseeintopf, geräucherter Speck, Menüsalat",
+          "price": "13.60",
+          "category": "Traditional",
+          "vegi": false
+        },
+        {
+          "name": "Gemüse Tajine",
+          "description": "Peperoni, Auberginen, Zucchetti, Kichererbsen, Rosinen, Couscous mit Kurkuma, Peperoncini, Menüsalat",
+          "price": "13.60",
+          "category": "Vitality",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-11T06:01:05+01:00"
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Überbackene Crespelle",
+          "description": "Mit Pilzfüllung und knackigem Marktsalat",
+          "price": "13.95",
+          "category": "Tagesangebot",
+          "vegi": true
+        },
+        {
+          "name": "Gebratenes Lachsmedaillon",
+          "description": "Auf Passionsfruchtsauce mit Wildreismix und gebratenem Lauch",
+          "price": "15.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Chili con carne",
+          "description": "Mit Reis und Sour Cream",
+          "price": "9.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Paniertes Kalbsschnitzel",
+          "description": "Knusprig & goldbraun, Preiselbeersauce und Zitrone, Beilagen nach Wahl",
+          "price": "19.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-11T06:01:05+01:00"
+    },
+    "mattenhof": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "items": [
+        {
+          "name": "Doradenfilet",
+          "description": "Petersilien Farce, Caponata, Fregola Sarda",
+          "price": "19.50",
+          "category": "Fisch",
+          "vegi": false
+        },
+        {
+          "name": "Polenta Schnitte gefüllt mit Pilzen und Kürbis",
+          "description": "Randenrahmsauce",
+          "price": "18.50",
+          "category": "Vegetarisch",
+          "vegi": true
+        },
+        {
+          "name": "Bio Rindsbraten „Suure Mocke“",
+          "description": "Marktgemüse, Kartoffelstock",
+          "price": "31.50",
+          "category": "Wochenhit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-11T06:01:05+01:00"
+    },
+    "bonapp": {
+      "status": "ok",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf"
+      ],
+      "items": [
+        {
+          "name": "Kalbsschulterbraten mit Herbsttrompeten",
+          "description": "Bratkartoffeln, grüne Bohnen",
+          "price": "14.50",
+          "category": "Menu 1",
+          "vegi": false
+        },
+        {
+          "name": "Tomme Vaudoise mit Aceto balsamico",
+          "description": "Bratkartoffeln, grüne Bohnen",
+          "price": "13.50",
+          "category": "Menu 2",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-11T06:01:05+01:00"
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-50-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-51-Allee-Cafe.pdf"
+      ],
+      "items": [
+        {
+          "name": "Sautierter Zander",
+          "description": "An Beurre Italienne mit gerösteten Mandeln, Wildreis, geschmorter Fenchel",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "Schweins Cordon bleu",
+          "description": "Zitrone, Ketchup, Bratkartoffeln, Rüebli und Erbsli",
+          "price": "17.50",
+          "category": "Menü 2",
+          "vegi": false
+        },
+        {
+          "name": "Frittierte Teigtaschen (Samosa)",
+          "description": "Mit Sweet Chillisauce, Glasnudelsalat",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-11T06:01:05+01:00"
+    },
+    "acappella": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/Neu_07._-_11.12.2026_Wochenkarte_aca.pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/14._-_18.12.2026_Wochenkarte_aca.pdf"
+      ],
+      "items": [
+        {
+          "name": "Chili con Carne",
+          "description": "Mit Kartoffelwürfeli, Sauerrahm & Maisbrötli",
+          "price": "18.50",
+          "category": "Teller 1",
+          "vegi": false
+        },
+        {
+          "name": "Rehpfeffer Jäger Art",
+          "description": "Mit Spätzli, Rotkraut & Marroni",
+          "price": "18.50",
+          "category": "Teller 2",
+          "vegi": false
+        },
+        {
+          "name": "Spaghetti 5P",
+          "description": "Mit Tomatenrahmsauce, Parmesan, Pfeffer & Flachpetersilie",
+          "price": "18.50",
+          "category": "Teller 3",
+          "vegi": true
+        },
+        {
+          "name": "Gebratenes Kalbssteak",
+          "description": "An Morchelrahmsauce, Butternudeln & Mischgemüse",
+          "price": "38.00",
+          "category": "acappella Hit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-11T06:01:05+01:00"
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "smashlab": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}
