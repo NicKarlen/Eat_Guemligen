@@ -224,9 +224,17 @@
             "11:00-14:00"
           ]
         },
+        "closures": [
+          {
+            "from": "2026-12-24",
+            "to": "2027-01-02",
+            "label": "Betriebsferien",
+            "sticker": "Festtage"
+          }
+        ],
         "source": "https://www.sunan-thai.ch/",
-        "note": "Abendzeiten stehen nicht auf der Website.",
-        "checked": "2026-12-07"
+        "checked": "2026-12-14",
+        "note": "Abendzeiten stehen nicht auf der Website. Wiedereröffnung am Dienstag, 5. Januar 2027."
       },
       "source": {
         "type": "none"
