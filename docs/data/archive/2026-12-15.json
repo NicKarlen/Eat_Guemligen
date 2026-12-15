@@ -1,0 +1,259 @@
+{
+  "schema": 2,
+  "date": "2026-12-15",
+  "weekday": "Dienstag",
+  "generated_at": "2026-12-15T06:01:04+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "items": [
+        {
+          "name": "Pouletbrust-Saltimbocca",
+          "description": "Marsalajus, Safranrisotto, Grillgemüse",
+          "price": "15.50",
+          "category": "Favorite",
+          "vegi": false
+        },
+        {
+          "name": "Rinds-Tataki vom Beefergrill",
+          "description": "Soja-Honigmayonnaise, Gemüse-Weizennudeln, Ingwer. Laktosefrei",
+          "price": "21.50",
+          "category": "Chefs Choice",
+          "vegi": false
+        },
+        {
+          "name": "Käsebuffet Deluxe",
+          "description": "Vacherin Mont d'Or, Tommè, Hartkäse, Chutneys, Trauben, Dörrfrüchte, Cornichons, Silberzwiebeli, Gschwellte, Märitsalat",
+          "price": "14.50",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Winterliches Salatbuffet",
+          "description": "Mit warmen Beilagen zum Ergänzen. Preis pro 100 g",
+          "price": "3.50",
+          "category": "Variety",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-15T06:01:04+01:00"
+    },
+    "sv-haco": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "items": [
+        {
+          "name": "Currywurst",
+          "description": "Pommes Frites, Coleslawsalat",
+          "price": "17.80",
+          "category": "Vom Chef",
+          "vegi": false
+        },
+        {
+          "name": "Chicken Sweet and Sour",
+          "description": "Ananas, Peperoni, Zwiebeln, Basmatireis, Menüsalat",
+          "price": "13.60",
+          "category": "Traditional",
+          "vegi": false
+        },
+        {
+          "name": "Veginuggets",
+          "description": "Hüttenkäsedip, Weizenrisotto mit Gemüse, Menüsalat",
+          "price": "13.60",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Spätzligratin",
+          "description": "Bechamel, Käse",
+          "price": "2.50",
+          "category": "Market",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-15T06:01:04+01:00"
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Auberginenragout mit Couscous",
+          "description": "Auberginenragout mit Ras-el-hanout, Couscous und Blumenkohlsalat mit Granatapfelkernen",
+          "price": "13.95",
+          "category": "Tagesangebot",
+          "vegi": true
+        },
+        {
+          "name": "Geschmorter Kalbfleischvogel",
+          "description": "Mit Polenta und gebratenen Zucchetti",
+          "price": "15.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Chili con carne",
+          "description": "Mit Reis und Sour Cream",
+          "price": "9.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Cordon bleu Grischuna",
+          "description": "200 g, mit Bündner Hobelfleisch und Bergkäse, Ketchup im Weckglas, Beilagen nach Wahl",
+          "price": "19.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-15T06:01:04+01:00"
+    },
+    "mattenhof": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "items": [
+        {
+          "name": "Schweinshalsbraten mit Zwetschgen",
+          "description": "Bohnen, Kartoffelgratin",
+          "price": "19.50",
+          "category": "Fleisch",
+          "vegi": false
+        },
+        {
+          "name": "Pikanter Kaiserschmarren",
+          "description": "Pilz-Quittenragout",
+          "price": "18.50",
+          "category": "Vegetarisch",
+          "vegi": true
+        },
+        {
+          "name": "Kalbsschnitzel an Zitronensauce",
+          "description": "Marktgemüse, hausgemachte Tagliatelle",
+          "price": "31.50",
+          "category": "Wochenhit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-15T06:01:04+01:00"
+    },
+    "bonapp": {
+      "status": "ok",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf"
+      ],
+      "items": [
+        {
+          "name": "Rindsgeschnetzeltes mit Curry und Tomaten",
+          "description": "Basmati, Mais-Peperonisalat",
+          "price": "14.50",
+          "category": "Menu 1",
+          "vegi": false
+        },
+        {
+          "name": "Gemüse-Chili",
+          "description": "Basmati, Mais-Peperonisalat",
+          "price": "13.50",
+          "category": "Menu 2",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-15T06:01:04+01:00"
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-51-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-52-Allee-Cafe.pdf"
+      ],
+      "items": [
+        {
+          "name": "Poulet Süss-Sauer",
+          "description": "Basmatireis, Zucchetti",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "Kalbsgeschnetzeltes Zürcherart",
+          "description": "Nudeln, geschmorte Bohnen",
+          "price": "19.00",
+          "category": "Menü 2",
+          "vegi": false
+        },
+        {
+          "name": "Tacos mit Tex-Mex-Füllung",
+          "description": "Bohnen, Mais, Kartoffeln, Gemüse, an rassiger Tomatensauce, Sauerrahm und Guacamole",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ],
+      "note": "Menüsalat und Suppe sind im Preis inbegriffen.",
+      "checked_at": "2026-12-15T06:01:04+01:00"
+    },
+    "acappella": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/November/Neu_07._-_11.12.2026_Wochenkarte_aca.pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/14._-_18.12.2026_Wochenkarte_aca.pdf"
+      ],
+      "items": [
+        {
+          "name": "Schweinsschnitzel paniert",
+          "description": "Gurken-Senf-Dip, Pommes Frites, Kohlraben mit Kräuter",
+          "price": "18.50",
+          "category": "Teller 1",
+          "vegi": false
+        },
+        {
+          "name": "Rindsgulasch",
+          "description": "Spätzli, Röschengemüse",
+          "price": "18.50",
+          "category": "Teller 2",
+          "vegi": false
+        },
+        {
+          "name": "Zucchetti Küchlein",
+          "description": "Mit Feta, Ricotta und Haferflocken, auf Tomatensauce & Pilawreis",
+          "price": "18.50",
+          "category": "Teller 3",
+          "vegi": true
+        },
+        {
+          "name": "Kalbs-Involtini",
+          "description": "Cognacrahmsauce, Tagliatelle, Röschengemüse",
+          "price": "28.00",
+          "category": "acappella Hit",
+          "vegi": false
+        }
+      ],
+      "note": "Wochenkarte 14.-18. Dezember 2026; the earlier PDF (7.-11.12.) was ignored.",
+      "checked_at": "2026-12-15T06:01:04+01:00"
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "smashlab": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}
