@@ -2,7 +2,7 @@
   "schema": 2,
   "date": "2026-12-16",
   "weekday": "Mittwoch",
-  "generated_at": "2026-12-16T06:01:05+01:00",
+  "generated_at": "2026-12-16T08:30:07+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -139,13 +139,28 @@
       "checked_at": "2026-12-16T06:01:05+01:00"
     },
     "bonapp": {
-      "status": "extract_failed",
+      "status": "ok",
       "source_urls": [
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf",
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf"
       ],
-      "error": "JSONDecodeError: Extra data: line 3 column 1 (char 331)",
-      "checked_at": "2026-12-16T06:01:05+01:00"
+      "items": [
+        {
+          "name": "Gebratene Pouletbrust an Glühweinsauce",
+          "description": "Spätzli, Broccoli",
+          "price": "14.50",
+          "category": "Menu 1",
+          "vegi": false
+        },
+        {
+          "name": "Spätzli-Gemüsegratin",
+          "description": "Randensalat, Mandelkuchen mit Zwetschgen",
+          "price": "13.50",
+          "category": "Menu 2",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-16T08:30:07+01:00"
     },
     "allee-cafe": {
       "status": "ok",
