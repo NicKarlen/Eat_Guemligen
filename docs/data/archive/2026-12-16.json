@@ -1,0 +1,235 @@
+{
+  "schema": 2,
+  "date": "2026-12-16",
+  "weekday": "Mittwoch",
+  "generated_at": "2026-12-16T06:01:05+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "items": [
+        {
+          "name": "Geschmorter Rindfleisch-Vogel",
+          "description": "Rotweinsauce, Kartoffelstock, Apfelrotkohl",
+          "price": "15.50",
+          "category": "Favorite",
+          "vegi": false
+        },
+        {
+          "name": "Gebratenes Wolfsbarschfilet",
+          "description": "Aprikosen-Lauchgemüse, neue Kartoffeln. Glutenfrei, laktosefrei",
+          "price": "18.50",
+          "category": "Chefs Choice",
+          "vegi": false
+        },
+        {
+          "name": "Marinierter Mozzarella",
+          "description": "Fenchelcarpaccio, Oliven, Dörrtomaten, Ebly. Glutenfrei",
+          "price": "14.50",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Winterliches Salatbuffet",
+          "description": "Mit warmen Beilagen zum Ergänzen",
+          "price": "3.50",
+          "category": "Variety",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-16T06:01:05+01:00"
+    },
+    "sv-haco": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "items": [
+        {
+          "name": "Bärner Mattehof Cordon bleu",
+          "description": "Gefüllt mit Schinken und Käse, Ketchup, Zitronenschnitz, Pommes Frites, Menüsalat",
+          "price": "19.50",
+          "category": "Vom Chef",
+          "vegi": false
+        },
+        {
+          "name": "Sautiertes Dorschfilet",
+          "description": "Gemüsevinaigrette, Dampfkartoffeln, pikanter Blumenkohl",
+          "price": "13.60",
+          "category": "Traditional",
+          "vegi": false
+        },
+        {
+          "name": "San Andrea Risotto",
+          "description": "Steinpilze, Kräuter, Menüsalat",
+          "price": "13.60",
+          "category": "Vitality",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-16T06:01:05+01:00"
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Winterlicher Gartenteller",
+          "description": "Mit Spätzli, Rotkraut, Rosenkohl, Sellerie, Karotten und Pilzsauce",
+          "price": "13.95",
+          "category": "Tagesangebot",
+          "vegi": true
+        },
+        {
+          "name": "Penang Curry mit Poulet",
+          "description": "An Erdnusssauce, mit Bio-Jasminreis und Pak-Choi",
+          "price": "15.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Chili con carne",
+          "description": "Mit Reis und Sour Cream",
+          "price": "9.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Oriental Chicken Burger",
+          "description": "Mit Pouletbrust, Muhammara-Hummus, Peperoni und Minze-Joghurtsauce, Beilagen nach Wahl",
+          "price": "18.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-16T06:01:05+01:00"
+    },
+    "mattenhof": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "items": [
+        {
+          "name": "Pouletschenkelragout Sweet & Sour",
+          "description": "Bio Jasminreis",
+          "price": "19.50",
+          "category": "Fleisch",
+          "vegi": false
+        },
+        {
+          "name": "Kabis Roulade mit Quinoa",
+          "description": "Sellerie Püree",
+          "price": "18.50",
+          "category": "Vegetarisch",
+          "vegi": true
+        },
+        {
+          "name": "Kalbsschnitzel an Zitronensauce",
+          "description": "Marktgemüse, hausgemachte Tagliatelle",
+          "price": "31.50",
+          "category": "Wochenhit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-16T06:01:05+01:00"
+    },
+    "bonapp": {
+      "status": "extract_failed",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf"
+      ],
+      "error": "JSONDecodeError: Extra data: line 3 column 1 (char 331)",
+      "checked_at": "2026-12-16T06:01:05+01:00"
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-51-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-52-Allee-Cafe.pdf"
+      ],
+      "items": [
+        {
+          "name": "Rindfleischvogel",
+          "description": "Polenta, glasierte Pfälzerkarotten",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "Kalbsgeschnetzeltes Zürcherart",
+          "description": "Nudeln, geschmorte Bohnen",
+          "price": "19.00",
+          "category": "Menü 2",
+          "vegi": false
+        },
+        {
+          "name": "Gemüselasagne",
+          "description": "",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-16T06:01:05+01:00"
+    },
+    "acappella": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/14._-_18.12.2026_Wochenkarte_aca.pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf"
+      ],
+      "items": [
+        {
+          "name": "Schweinsschnitzel paniert",
+          "description": "Gurken-Senf-Dip, Pommes Frites, Kohlraben mit Kräuter",
+          "price": "18.50",
+          "category": "Teller 1",
+          "vegi": false
+        },
+        {
+          "name": "Rindsgulasch",
+          "description": "Spätzli, Röschengemüse",
+          "price": "18.50",
+          "category": "Teller 2",
+          "vegi": false
+        },
+        {
+          "name": "Zucchetti Küchlein",
+          "description": "Mit Feta, Ricotta und Haferflocken, auf Tomatensauce und Pilawreis",
+          "price": "18.50",
+          "category": "Teller 3",
+          "vegi": true
+        },
+        {
+          "name": "Kalbs-Involtini",
+          "description": "Cognacrahmsauce, Tagliatelle, Röschengemüse",
+          "price": "28.00",
+          "category": "acappella Hit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-16T06:01:05+01:00"
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "smashlab": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}
