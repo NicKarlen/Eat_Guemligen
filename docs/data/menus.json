@@ -2,7 +2,7 @@
   "schema": 2,
   "date": "2026-12-17",
   "weekday": "Donnerstag",
-  "generated_at": "2026-12-17T06:01:07+01:00",
+  "generated_at": "2026-12-17T08:30:08+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -180,13 +180,42 @@
       "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "acappella": {
-      "status": "no_menu_today",
+      "status": "ok",
       "source_urls": [
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/14._-_18.12.2026_Wochenkarte_aca.pdf",
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf"
       ],
-      "note": "The weekly PDFs cover 14.-18.12.2026 and 21.-23.12.2026. Today (17.12.) falls in the first week, but the Wochenkarte does not assign dishes to individual weekdays, so today's dishes cannot be determin",
-      "checked_at": "2026-12-17T06:01:07+01:00"
+      "items": [
+        {
+          "name": "Schweinsschnitzel paniert",
+          "description": "Gurken-Senf-Dip, Pommes Frites, Kohlraben mit Kräuter",
+          "price": "18.50",
+          "category": "Teller 1",
+          "vegi": false
+        },
+        {
+          "name": "Rindsgulasch",
+          "description": "Spätzli, Röschengemüse",
+          "price": "18.50",
+          "category": "Teller 2",
+          "vegi": false
+        },
+        {
+          "name": "Zucchetti Küchlein",
+          "description": "Mit Feta, Ricotta und Haferflocken, auf Tomatensauce und Pilawreis",
+          "price": "18.50",
+          "category": "Teller 3",
+          "vegi": true
+        },
+        {
+          "name": "Kalbs-Involtini",
+          "description": "Cognacrahmsauce, Tagliatelle, Röschengemüse",
+          "price": "28.00",
+          "category": "acappella Hit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-17T08:30:08+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
