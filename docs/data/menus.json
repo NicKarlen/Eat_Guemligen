@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-12-16",
-  "weekday": "Mittwoch",
-  "generated_at": "2026-12-16T08:30:07+01:00",
+  "date": "2026-12-17",
+  "weekday": "Donnerstag",
+  "generated_at": "2026-12-17T06:01:07+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -11,22 +11,22 @@
       ],
       "items": [
         {
-          "name": "Geschmorter Rindfleisch-Vogel",
-          "description": "Rotweinsauce, Kartoffelstock, Apfelrotkohl",
+          "name": "Pasta Calabrese",
+          "description": "Spaghetti, Salsiccia piccante, Tomatensauce, Basilikum, Grana Padano | Saisonsalat",
           "price": "15.50",
           "category": "Favorite",
           "vegi": false
         },
         {
-          "name": "Gebratenes Wolfsbarschfilet",
-          "description": "Aprikosen-Lauchgemüse, neue Kartoffeln. Glutenfrei, laktosefrei",
+          "name": "Türkischer Hackfleischspiess",
+          "description": "Ajvar, Djuvec-Reis, Ofenzucchetti",
           "price": "18.50",
           "category": "Chefs Choice",
           "vegi": false
         },
         {
-          "name": "Marinierter Mozzarella",
-          "description": "Fenchelcarpaccio, Oliven, Dörrtomaten, Ebly. Glutenfrei",
+          "name": "Süsskartoffel-Curry",
+          "description": "Bulgur, Peperoni, Pastinaken, Bohnen, Kokosmilch, Cashewnüsse | Saisonsalat",
           "price": "14.50",
           "category": "Vitality",
           "vegi": true
@@ -36,10 +36,10 @@
           "description": "Mit warmen Beilagen zum Ergänzen",
           "price": "3.50",
           "category": "Variety",
-          "vegi": true
+          "vegi": false
         }
       ],
-      "checked_at": "2026-12-16T06:01:05+01:00"
+      "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "sv-haco": {
       "status": "ok",
@@ -48,28 +48,21 @@
       ],
       "items": [
         {
-          "name": "Bärner Mattehof Cordon bleu",
-          "description": "Gefüllt mit Schinken und Käse, Ketchup, Zitronenschnitz, Pommes Frites, Menüsalat",
-          "price": "19.50",
-          "category": "Vom Chef",
-          "vegi": false
-        },
-        {
-          "name": "Sautiertes Dorschfilet",
-          "description": "Gemüsevinaigrette, Dampfkartoffeln, pikanter Blumenkohl",
+          "name": "Weihnachtsmenu",
+          "description": "Rosa gebratenes Rindsentrécôte, Calvadossauce, Kartoffelgratin, gedünstetes Gemüse",
           "price": "13.60",
           "category": "Traditional",
           "vegi": false
         },
         {
-          "name": "San Andrea Risotto",
-          "description": "Steinpilze, Kräuter, Menüsalat",
+          "name": "Weihnachtsmenu",
+          "description": "Blumenkohl-Käsemedaillon, Kräuterquarkdip, Kartoffelgratin, gedünstetes Gemüse",
           "price": "13.60",
           "category": "Vitality",
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-16T06:01:05+01:00"
+      "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "coop": {
       "status": "ok",
@@ -78,35 +71,28 @@
       ],
       "items": [
         {
-          "name": "Winterlicher Gartenteller",
-          "description": "Mit Spätzli, Rotkraut, Rosenkohl, Sellerie, Karotten und Pilzsauce",
+          "name": "Berner Zwiebelkuchen",
+          "description": "Mit knackigem Marktsalat",
           "price": "13.95",
-          "category": "Tagesangebot",
+          "category": "Tagesmenü",
           "vegi": true
         },
         {
-          "name": "Penang Curry mit Poulet",
-          "description": "An Erdnusssauce, mit Bio-Jasminreis und Pak-Choi",
+          "name": "Fleischkäse Cordon bleu",
+          "description": "Mit Ketchup im Weckglas, knuspriger Rösti und Bio-Spinat mit Zwiebeln",
           "price": "15.95",
-          "category": "Tagesangebot",
+          "category": "Tagesmenü",
           "vegi": false
         },
         {
-          "name": "Chili con carne",
-          "description": "Mit Reis und Sour Cream",
+          "name": "Gebratener Halloumi",
+          "description": "Auf mediterranem Reis",
           "price": "9.95",
-          "category": "Tagesangebot",
-          "vegi": false
-        },
-        {
-          "name": "Oriental Chicken Burger",
-          "description": "Mit Pouletbrust, Muhammara-Hummus, Peperoni und Minze-Joghurtsauce, Beilagen nach Wahl",
-          "price": "18.95",
-          "category": "Tagesangebot",
-          "vegi": false
+          "category": "Tagesmenü",
+          "vegi": true
         }
       ],
-      "checked_at": "2026-12-16T06:01:05+01:00"
+      "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "mattenhof": {
       "status": "ok",
@@ -115,15 +101,15 @@
       ],
       "items": [
         {
-          "name": "Pouletschenkelragout Sweet & Sour",
-          "description": "Bio Jasminreis",
+          "name": "Rindfleischvogel an Rotweinsauce",
+          "description": "Apfel-Rotkraut, Kartoffelstock",
           "price": "19.50",
           "category": "Fleisch",
           "vegi": false
         },
         {
-          "name": "Kabis Roulade mit Quinoa",
-          "description": "Sellerie Püree",
+          "name": "Randen-Zwiebel Tarte Tatin",
+          "description": "Mais Espuma",
           "price": "18.50",
           "category": "Vegetarisch",
           "vegi": true
@@ -136,31 +122,31 @@
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-16T06:01:05+01:00"
+      "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "bonapp": {
       "status": "ok",
       "source_urls": [
-        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-50.pdf",
-        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf"
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-52.pdf"
       ],
       "items": [
         {
-          "name": "Gebratene Pouletbrust an Glühweinsauce",
-          "description": "Spätzli, Broccoli",
+          "name": "Fleischvogel",
+          "description": "Kartoffelstock, Erbsli und Rüebli",
           "price": "14.50",
           "category": "Menu 1",
           "vegi": false
         },
         {
-          "name": "Spätzli-Gemüsegratin",
-          "description": "Randensalat, Mandelkuchen mit Zwetschgen",
+          "name": "Kichererbsen-Gulasch mit Gemüsestreifen",
+          "description": "Kartoffelstock, Erbsli und Rüebli",
           "price": "13.50",
           "category": "Menu 2",
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-16T08:30:07+01:00"
+      "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "allee-cafe": {
       "status": "ok",
@@ -170,66 +156,37 @@
       ],
       "items": [
         {
-          "name": "Rindfleischvogel",
-          "description": "Polenta, glasierte Pfälzerkarotten",
+          "name": "Schweinsrahmschnitzel",
+          "description": "Früchtegarnitur, Nudeln, Romanesco",
           "price": "15.50",
           "category": "Menü 1",
           "vegi": false
         },
         {
           "name": "Kalbsgeschnetzeltes Zürcherart",
-          "description": "Nudeln, geschmorte Bohnen",
-          "price": "19.00",
+          "description": "Kartoffelgratin, geschmorte Bohnen",
+          "price": "18.50",
           "category": "Menü 2",
           "vegi": false
         },
         {
-          "name": "Gemüselasagne",
-          "description": "",
+          "name": "Risotto mit Lauch und Tofu",
+          "description": "Reibkäse",
           "price": "12.50",
           "category": "Menü 3",
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-16T06:01:05+01:00"
+      "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "acappella": {
-      "status": "ok",
+      "status": "no_menu_today",
       "source_urls": [
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/14._-_18.12.2026_Wochenkarte_aca.pdf",
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf"
       ],
-      "items": [
-        {
-          "name": "Schweinsschnitzel paniert",
-          "description": "Gurken-Senf-Dip, Pommes Frites, Kohlraben mit Kräuter",
-          "price": "18.50",
-          "category": "Teller 1",
-          "vegi": false
-        },
-        {
-          "name": "Rindsgulasch",
-          "description": "Spätzli, Röschengemüse",
-          "price": "18.50",
-          "category": "Teller 2",
-          "vegi": false
-        },
-        {
-          "name": "Zucchetti Küchlein",
-          "description": "Mit Feta, Ricotta und Haferflocken, auf Tomatensauce und Pilawreis",
-          "price": "18.50",
-          "category": "Teller 3",
-          "vegi": true
-        },
-        {
-          "name": "Kalbs-Involtini",
-          "description": "Cognacrahmsauce, Tagliatelle, Röschengemüse",
-          "price": "28.00",
-          "category": "acappella Hit",
-          "vegi": false
-        }
-      ],
-      "checked_at": "2026-12-16T06:01:05+01:00"
+      "note": "The weekly PDFs cover 14.-18.12.2026 and 21.-23.12.2026. Today (17.12.) falls in the first week, but the Wochenkarte does not assign dishes to individual weekdays, so today's dishes cannot be determin",
+      "checked_at": "2026-12-17T06:01:07+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
