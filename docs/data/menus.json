@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-12-18",
-  "weekday": "Freitag",
-  "generated_at": "2026-12-18T06:01:07+01:00",
+  "date": "2026-12-21",
+  "weekday": "Montag",
+  "generated_at": "2026-12-21T06:01:06+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -11,22 +11,22 @@
       ],
       "items": [
         {
-          "name": "Riz Casimir",
-          "description": "Pouletgeschnetzeltes, Langkornreis, Currysauce, Früchte, Saisonsalat. Wählen Sie scharf oder mild",
+          "name": "Kalbs-Hacktätschli",
+          "description": "Stroganoffsauce, Knöpfli, Bohnen",
           "price": "15.50",
           "category": "Favorite",
           "vegi": false
         },
         {
-          "name": "Pilzravioli",
-          "description": "Rahmsauce, gebratene Waldpilze, Kürbiswürfel, Kräuter, Bündnerfleisch, Menüsalat",
-          "price": "18.50",
+          "name": "Fish & Chips",
+          "description": "Zanderknusperli, Country Fries, hausgemachte Remouladensauce | Menüsalat",
+          "price": "19.50",
           "category": "Chefs Choice",
           "vegi": false
         },
         {
-          "name": "Pilzravioli Vegistyle",
-          "description": "Rahmsauce, gebratene Waldpilze, Kürbiswürfel, Kräuter, Menüsalat",
+          "name": "Cheese Nuggets & Chips",
+          "description": "Chili Cheese Nuggets, Country Fries, hausgemachte Remouladensauce | Menüsalat",
           "price": "14.50",
           "category": "Vitality",
           "vegi": true
@@ -36,10 +36,10 @@
           "description": "Mit warmen Beilagen zum Ergänzen",
           "price": "3.50",
           "category": "Variety",
-          "vegi": false
+          "vegi": true
         }
       ],
-      "checked_at": "2026-12-18T06:01:07+01:00"
+      "checked_at": "2026-12-21T06:01:06+01:00"
     },
     "sv-haco": {
       "status": "ok",
@@ -48,28 +48,21 @@
       ],
       "items": [
         {
-          "name": "The Chicago Burger",
-          "description": "Schweizer Rindfleisch, Käse, pikante Cocktailsauce, Coleslaw, Zwiebelringe, Brioche Bun, knusprige Pommes frites",
-          "price": "19.20",
-          "category": "Vom Chef",
-          "vegi": false
-        },
-        {
-          "name": "Schweins Rahmschnitzel",
-          "description": "Nudeln, Mischgemüse",
+          "name": "Schweinsgeschnetzeltes",
+          "description": "Paprikasauce, Nudeln, gedünstete Bohnen",
           "price": "13.60",
           "category": "Traditional",
           "vegi": false
         },
         {
-          "name": "Quorngeschnetzeltes",
-          "description": "Paprikasauce, Nudeln, Mischgemüse",
+          "name": "Vegi Gyoza",
+          "description": "Wasabi-Sojadressing, Basmatireis, Asiagemüse",
           "price": "13.60",
           "category": "Vitality",
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-18T06:01:07+01:00"
+      "checked_at": "2026-12-21T06:01:06+01:00"
     },
     "coop": {
       "status": "ok",
@@ -78,15 +71,15 @@
       ],
       "items": [
         {
-          "name": "Fregola Sarda mit Steinpilz-Ragout",
-          "description": "Mit Baumnüssen und knackigem Marktsalat",
+          "name": "Knuspriges Pastetchen",
+          "description": "Mit Rosenkohlragout, Pilawreis und Rüebli",
           "price": "13.95",
           "category": "Tagesmenü",
           "vegi": true
         },
         {
-          "name": "Wolfsbarschfilets mit Weissweinsauce",
-          "description": "Mit Venere-Reis und gebackenen Randen",
+          "name": "Poulet Brust Suprême",
+          "description": "Mit Quitten-Rosmarin-Zimt-Sauce, Duchesse-Kartoffeln und Bio-Lattich",
           "price": "15.95",
           "category": "Tagesmenü",
           "vegi": false
@@ -99,44 +92,22 @@
           "vegi": true
         },
         {
-          "name": "Paniertes Kalbsschnitzel",
-          "description": "Knusprig & goldbraun, Preiselbeersauce und Zitrone, Beilagen nach Wahl",
-          "price": "19.95",
+          "name": "Rezente Käsewurst",
+          "description": "Senf im Weckglas, Beilagen nach Wahl",
+          "price": "16.95",
           "category": "Tagesmenü",
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-18T06:01:07+01:00"
+      "checked_at": "2026-12-21T06:01:06+01:00"
     },
     "mattenhof": {
-      "status": "ok",
+      "status": "no_menu_today",
       "source_urls": [
         "https://www.restaurant-mattenhof.ch/tageskarte/"
       ],
-      "items": [
-        {
-          "name": "Gebratenes Zanderfilet",
-          "description": "Schwarze Bohnen, Kürbis-Kokospüree",
-          "price": "19.50",
-          "category": "Fisch",
-          "vegi": false
-        },
-        {
-          "name": "Bio Farfalle",
-          "description": "Tomatensauce, Parmesan",
-          "price": "18.50",
-          "category": "Vegetarisch",
-          "vegi": true
-        },
-        {
-          "name": "Kalbsschnitzel an Zitronensauce",
-          "description": "Marktgemüse, hausgemachte Tagliatelle",
-          "price": "31.50",
-          "category": "Wochenhit",
-          "vegi": false
-        }
-      ],
-      "checked_at": "2026-12-18T06:01:07+01:00"
+      "note": "Page shows Montag, 4. Januar 2027, not today (21.12.2026).",
+      "checked_at": "2026-12-21T06:01:06+01:00"
     },
     "bonapp": {
       "status": "ok",
@@ -146,21 +117,21 @@
       ],
       "items": [
         {
-          "name": "Älplermagronen mit Speck",
-          "description": "Röstzwiebeln und kleiner Apfelmus, Blattsalat",
+          "name": "Schweinsbraten an Pilzrahmsauce",
+          "description": "Schupfnudeln, geschmortes Rotkraut",
           "price": "14.50",
           "category": "Menu 1",
           "vegi": false
         },
         {
-          "name": "Pfannkuchen mit Spinat und Champignons",
-          "description": "Gefüllt, dazu Blattsalat",
+          "name": "Serviettenknödel auf Pilzrahmsauce",
+          "description": "Geschmortes Rotkraut, gemischter Salat",
           "price": "13.50",
           "category": "Menu 2",
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-18T06:01:07+01:00"
+      "checked_at": "2026-12-21T06:01:06+01:00"
     },
     "allee-cafe": {
       "status": "ok",
@@ -170,29 +141,21 @@
       ],
       "items": [
         {
-          "name": "Fischstäbli mit Tartarsauce",
-          "description": "Zitrone, Salzkartoffeln, Rahmspinat. Fisch aus Deutschland.",
+          "name": "Poulet Stroganoff",
+          "description": "Nudeln, gedämpfte Tomate",
           "price": "15.50",
           "category": "Menü 1",
           "vegi": false
         },
         {
-          "name": "Kalbsgeschnetzeltes Zürcherart",
-          "description": "Nudeln, geschmorte Bohnen",
-          "price": "19.00",
-          "category": "Menü 2",
-          "vegi": false
-        },
-        {
-          "name": "Paniertes Pouletschnitzel Sandwich",
-          "description": "Mit Currymayosauce, Lollo und Garnituren",
+          "name": "2 Stk Toast Hawaii",
+          "description": "Mit Schinken und ohne Schinken",
           "price": "12.50",
           "category": "Menü 3",
           "vegi": false
         }
       ],
-      "note": "Menüsalat und Suppe sind im Preis inbegriffen. Menü 3 ist als «Hot» gekennzeichnet.",
-      "checked_at": "2026-12-18T06:01:07+01:00"
+      "checked_at": "2026-12-21T06:01:06+01:00"
     },
     "acappella": {
       "status": "ok",
@@ -202,35 +165,35 @@
       ],
       "items": [
         {
-          "name": "Schweinsschnitzel paniert",
-          "description": "Gurken-Senf-Dip, Pommes Frites, Kohlraben mit Kräuter",
+          "name": "Fritierte Pouletschenkel-Knusperli",
+          "description": "Currysauce, Pilawreis & gedünstete Kefen",
           "price": "18.50",
           "category": "Teller 1",
           "vegi": false
         },
         {
-          "name": "Rindsgulasch",
-          "description": "Spätzli, Röschengemüse",
+          "name": "Geschmorter Kalbsbraten an Salbeijus",
+          "description": "Butternudeln & Wintergemüse",
           "price": "18.50",
           "category": "Teller 2",
           "vegi": false
         },
         {
-          "name": "Zucchetti Küchlein",
-          "description": "Mit Feta, Ricotta und Haferflocken, auf Tomatensauce und Pilawreis",
+          "name": "Linsen Dal mit Kokosnussmilch",
+          "description": "Mit Pitabrot & gebratenen Ananasscheiben",
           "price": "18.50",
           "category": "Teller 3",
           "vegi": true
         },
         {
-          "name": "Kalbs-Involtini",
-          "description": "Cognacrahmsauce, Tagliatelle, Röschengemüse",
-          "price": "28.00",
+          "name": "Gebratenes Rindssteak an Pfefferrahmsauce",
+          "description": "Pommes frites & Wintergemüse",
+          "price": "38.00",
           "category": "acappella Hit",
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-18T06:01:07+01:00"
+      "checked_at": "2026-12-21T06:01:06+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
