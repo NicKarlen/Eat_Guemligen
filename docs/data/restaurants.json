@@ -82,9 +82,17 @@
             "07:30-17:00"
           ]
         },
+        "closures": [
+          {
+            "from": "2026-12-25",
+            "to": "2026-12-26",
+            "label": "Weihnachten",
+            "sticker": "Geschlossen"
+          }
+        ],
         "source": "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html",
-        "note": "Spezialöffnungszeiten (Feiertage) stehen auf der Coop-Website.",
-        "checked": "2026-12-07"
+        "checked": "2026-12-21",
+        "note": "Am 24.12. offen von 07:30 bis 17:00. Spezialöffnungszeiten (Feiertage) stehen auf der Coop-Website."
       },
       "source": {
         "type": "html",
@@ -197,9 +205,17 @@
             "11:30-14:00"
           ]
         },
+        "closures": [
+          {
+            "from": "2026-12-24",
+            "to": "2027-01-03",
+            "label": "Betriebsferien",
+            "sticker": "Betriebsferien"
+          }
+        ],
         "source": "https://www.restaurant-acappella.ch/",
-        "note": "Ab Januar 2027 zusätzlich jeden letzten Freitag im Monat abends (ohne Juli und Dezember).",
-        "checked": "2026-12-07"
+        "checked": "2026-12-21",
+        "note": "Ab Januar 2027 zusätzlich jeden letzten Freitag im Monat abends (ohne Juli und Dezember)."
       },
       "source": {
         "type": "pdf",
