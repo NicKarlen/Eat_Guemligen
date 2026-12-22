@@ -1,8 +1,8 @@
 {
   "schema": 2,
-  "date": "2026-12-21",
-  "weekday": "Montag",
-  "generated_at": "2026-12-21T06:01:06+01:00",
+  "date": "2026-12-22",
+  "weekday": "Dienstag",
+  "generated_at": "2026-12-22T06:01:04+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -11,22 +11,22 @@
       ],
       "items": [
         {
-          "name": "Kalbs-Hacktätschli",
-          "description": "Stroganoffsauce, Knöpfli, Bohnen",
+          "name": "Beef & Madras Curry",
+          "description": "Rindsgeschnetzeltes, Madras Currysauce, Karotten, Peperoni, Kefen, Langkornreis | Saisonsalat",
           "price": "15.50",
           "category": "Favorite",
           "vegi": false
         },
         {
-          "name": "Fish & Chips",
-          "description": "Zanderknusperli, Country Fries, hausgemachte Remouladensauce | Menüsalat",
-          "price": "19.50",
+          "name": "Tandoori-Bowl",
+          "description": "Tandoori-Pouletbrust, Avocado, Rotkrautsalat, Edamame, Kürbis, Couscous, Joghurtsauce. Laktosefrei",
+          "price": "18.50",
           "category": "Chefs Choice",
           "vegi": false
         },
         {
-          "name": "Cheese Nuggets & Chips",
-          "description": "Chili Cheese Nuggets, Country Fries, hausgemachte Remouladensauce | Menüsalat",
+          "name": "Tandoori-Vegi Bowl",
+          "description": "Tandoori-Paneer, Avocado, Rotkrautsalat, Edamame, Kürbis, Couscous, Joghurtsauce",
           "price": "14.50",
           "category": "Vitality",
           "vegi": true
@@ -39,7 +39,7 @@
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-21T06:01:06+01:00"
+      "checked_at": "2026-12-22T06:01:04+01:00"
     },
     "sv-haco": {
       "status": "ok",
@@ -48,21 +48,21 @@
       ],
       "items": [
         {
-          "name": "Schweinsgeschnetzeltes",
-          "description": "Paprikasauce, Nudeln, gedünstete Bohnen",
+          "name": "Cannelloni di Manzo",
+          "description": "Rindshackfleisch, fruchtige Tomatensauce, Menüsalat",
           "price": "13.60",
           "category": "Traditional",
           "vegi": false
         },
         {
-          "name": "Vegi Gyoza",
-          "description": "Wasabi-Sojadressing, Basmatireis, Asiagemüse",
+          "name": "Cannelloni di Nonna",
+          "description": "Ricotta-Spinatfüllung, fruchtige Tomatensauce, Menüsalat",
           "price": "13.60",
           "category": "Vitality",
           "vegi": true
         }
       ],
-      "checked_at": "2026-12-21T06:01:06+01:00"
+      "checked_at": "2026-12-22T06:01:04+01:00"
     },
     "coop": {
       "status": "ok",
@@ -71,43 +71,43 @@
       ],
       "items": [
         {
-          "name": "Knuspriges Pastetchen",
-          "description": "Mit Rosenkohlragout, Pilawreis und Rüebli",
+          "name": "Süsskartoffel-Bohnen-Tätschli",
+          "description": "Mit Ingwer-Rotkraut, Joghurtdip und Chicorée-Salat mit Orangen",
           "price": "13.95",
-          "category": "Tagesmenü",
+          "category": "Tagesangebot",
           "vegi": true
         },
         {
-          "name": "Poulet Brust Suprême",
-          "description": "Mit Quitten-Rosmarin-Zimt-Sauce, Duchesse-Kartoffeln und Bio-Lattich",
+          "name": "Lammgeschnetzeltes provenzialische Art",
+          "description": "Mit Bandnudeln und Wirz",
           "price": "15.95",
-          "category": "Tagesmenü",
+          "category": "Tagesangebot",
           "vegi": false
         },
         {
           "name": "Gebratener Halloumi",
           "description": "Auf mediterranem Reis",
           "price": "9.95",
-          "category": "Tagesmenü",
+          "category": "Tagesangebot",
           "vegi": true
         },
         {
-          "name": "Rezente Käsewurst",
-          "description": "Senf im Weckglas, Beilagen nach Wahl",
-          "price": "16.95",
-          "category": "Tagesmenü",
+          "name": "Cordon bleu Valais",
+          "description": "200 g, mit Raclettekäse, Speck und Ketchup im Weckglas. Beilagen nach Wahl",
+          "price": "19.95",
+          "category": "Tagesangebot",
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-21T06:01:06+01:00"
+      "checked_at": "2026-12-22T06:01:04+01:00"
     },
     "mattenhof": {
       "status": "no_menu_today",
       "source_urls": [
         "https://www.restaurant-mattenhof.ch/tageskarte/"
       ],
-      "note": "Page shows Montag, 4. Januar 2027, not today (21.12.2026).",
-      "checked_at": "2026-12-21T06:01:06+01:00"
+      "note": "Page shows Montag, 4. Januar 2027, not today (Dienstag, 22.12.2026).",
+      "checked_at": "2026-12-22T06:01:04+01:00"
     },
     "bonapp": {
       "status": "ok",
@@ -117,51 +117,51 @@
       ],
       "items": [
         {
-          "name": "Schweinsbraten an Pilzrahmsauce",
-          "description": "Schupfnudeln, geschmortes Rotkraut",
+          "name": "Hamme und Saucisson",
+          "description": "Senf, Schnittlauchkartoffeln, Lauchgemüse",
           "price": "14.50",
           "category": "Menu 1",
           "vegi": false
         },
         {
-          "name": "Serviettenknödel auf Pilzrahmsauce",
-          "description": "Geschmortes Rotkraut, gemischter Salat",
+          "name": "Eglifilets im Bierteig",
+          "description": "Zitronen-Mayo, Schnittlauchkartoffeln, Lauchgemüse",
           "price": "13.50",
           "category": "Menu 2",
-          "vegi": true
+          "vegi": false
         }
       ],
-      "checked_at": "2026-12-21T06:01:06+01:00"
+      "checked_at": "2026-12-22T06:01:04+01:00"
     },
     "allee-cafe": {
       "status": "ok",
       "source_urls": [
-        "https://www.alenia.ch/app/uploads/sites/2/2026/11/Wo-51-Allee-Cafe.pdf",
-        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-52-Allee-Cafe.pdf"
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-52-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-53-Allee-Cafe-.pdf"
       ],
       "items": [
         {
-          "name": "Poulet Stroganoff",
-          "description": "Nudeln, gedämpfte Tomate",
+          "name": "Waadtländer Saucisson",
+          "description": "Senf, Dampfkartoffeln, Lauchgemüse, Schwarzwurzel",
           "price": "15.50",
           "category": "Menü 1",
           "vegi": false
         },
         {
-          "name": "2 Stk Toast Hawaii",
-          "description": "Mit Schinken und ohne Schinken",
+          "name": "Spaghetti an Tomatensauce",
+          "description": "",
           "price": "12.50",
           "category": "Menü 3",
-          "vegi": false
+          "vegi": true
         }
       ],
-      "checked_at": "2026-12-21T06:01:06+01:00"
+      "checked_at": "2026-12-22T06:01:04+01:00"
     },
     "acappella": {
       "status": "ok",
       "source_urls": [
-        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/14._-_18.12.2026_Wochenkarte_aca.pdf",
-        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf"
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Januar/04._-_08.01.2027_Wochenkarte_aca..pdf"
       ],
       "items": [
         {
@@ -172,8 +172,8 @@
           "vegi": false
         },
         {
-          "name": "Geschmorter Kalbsbraten an Salbeijus",
-          "description": "Butternudeln & Wintergemüse",
+          "name": "Geschmorter Kalbsbraten",
+          "description": "An Salbeijus, Butternudeln & Wintergemüse",
           "price": "18.50",
           "category": "Teller 2",
           "vegi": false
@@ -186,14 +186,14 @@
           "vegi": true
         },
         {
-          "name": "Gebratenes Rindssteak an Pfefferrahmsauce",
-          "description": "Pommes frites & Wintergemüse",
+          "name": "Gebratenes Rindssteak",
+          "description": "An Pfefferrahmsauce, Pommes frites & Wintergemüse",
           "price": "38.00",
           "category": "acappella Hit",
           "vegi": false
         }
       ],
-      "checked_at": "2026-12-21T06:01:06+01:00"
+      "checked_at": "2026-12-22T06:01:04+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
