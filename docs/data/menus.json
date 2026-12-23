@@ -2,7 +2,7 @@
   "schema": 2,
   "date": "2026-12-23",
   "weekday": "Mittwoch",
-  "generated_at": "2026-12-23T06:01:01+01:00",
+  "generated_at": "2026-12-23T08:30:16+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "ok",
@@ -106,8 +106,8 @@
       "source_urls": [
         "https://www.restaurant-mattenhof.ch/tageskarte/"
       ],
-      "note": "Page shows Montag, 4. Januar 2027, not today (Mittwoch, 23.12.2026).",
-      "checked_at": "2026-12-23T06:01:01+01:00"
+      "note": "Die Seite zeigt das Menü für Montag, 4. Januar 2027, nicht für heute (Mittwoch, 23.12.2026).",
+      "checked_at": "2026-12-23T08:30:16+01:00"
     },
     "bonapp": {
       "status": "ok",
