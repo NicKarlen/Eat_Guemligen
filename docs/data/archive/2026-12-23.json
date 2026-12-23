@@ -1,0 +1,214 @@
+{
+  "schema": 2,
+  "date": "2026-12-23",
+  "weekday": "Mittwoch",
+  "generated_at": "2026-12-23T06:01:01+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "items": [
+        {
+          "name": "Tortellini Tricolore di Manzo",
+          "description": "Rindfleischfüllung, 5 Pi Sauce, Parmesan | Menüsalat",
+          "price": "15.50",
+          "category": "Favorite",
+          "vegi": false
+        },
+        {
+          "name": "The Christmas Burger",
+          "description": "Beefburger, Brioche Bun, Brie, Rucola, Apfel-Zimt Rotkraut, Preiselbeermayo, Potatoes Wedges | Saisonsalat",
+          "price": "20.50",
+          "category": "Chefs Choice",
+          "vegi": false
+        },
+        {
+          "name": "Christmas Vegi Burger",
+          "description": "Crispy Burger Patty, Brioche Bun, Brie, Rucola, Apfel-Zimt Rotkraut, Preiselbeermayo, Potatoes Wedges | Saisonsalat",
+          "price": "14.50",
+          "category": "Vitality",
+          "vegi": true
+        },
+        {
+          "name": "Winterliches Salatbuffet",
+          "description": "Mit warmen Beilagen zum Ergänzen",
+          "price": "3.50",
+          "category": "Variety",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-23T06:01:01+01:00"
+    },
+    "sv-haco": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "items": [
+        {
+          "name": "Chicken Nuggets",
+          "description": "Currysauce, Pommes Frites, glasierte Karotten",
+          "price": "13.60",
+          "category": "Traditional",
+          "vegi": false
+        },
+        {
+          "name": "Vegi Nuggets",
+          "description": "Currysauce, Pommes Frites, glasierte Karotten",
+          "price": "13.60",
+          "category": "Vitality",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-23T06:01:01+01:00"
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Überbackene Polentaschnitten",
+          "description": "Mit Pilzragout, Spinat und rohem Broccolisalat mit Mandeln",
+          "price": "13.95",
+          "category": "Tagesangebot",
+          "vegi": true
+        },
+        {
+          "name": "Schweins-Saltimbocca",
+          "description": "Mit Marsalasauce, Bratkartoffeln und Wurzelgemüse",
+          "price": "15.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Gebratener Halloumi",
+          "description": "Auf mediterranem Reis",
+          "price": "9.95",
+          "category": "Tagesangebot",
+          "vegi": true
+        },
+        {
+          "name": "Classic Beef Burger",
+          "description": "Mit Rindfleisch, Tomaten, Lattich und Ketchup, Beilagen nach Wahl",
+          "price": "18.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-23T06:01:01+01:00"
+    },
+    "mattenhof": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "note": "Page shows Montag, 4. Januar 2027, not today (Mittwoch, 23.12.2026).",
+      "checked_at": "2026-12-23T06:01:01+01:00"
+    },
+    "bonapp": {
+      "status": "ok",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-51.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-52.pdf"
+      ],
+      "items": [
+        {
+          "name": "Riz Casimir mit Poulet",
+          "description": "Bunter Blattsalat",
+          "price": "14.50",
+          "category": "Menu 1",
+          "vegi": false
+        },
+        {
+          "name": "Riz Casimir mit Gemüse und Früchten",
+          "description": "Bunter Blattsalat",
+          "price": "13.50",
+          "category": "Menu 2",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-23T06:01:01+01:00"
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-52-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-53-Allee-Cafe-.pdf"
+      ],
+      "items": [
+        {
+          "name": "Truten Picatta",
+          "description": "An Tomatensauce, Teigwaren, Broccoli",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "Gemüsekuchen",
+          "description": "Broccoli, Rüebli, Kohlraben, Tomaten, Mozzarella; Salattellerli",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-23T06:01:01+01:00"
+    },
+    "acappella": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Januar/04._-_08.01.2027_Wochenkarte_aca..pdf"
+      ],
+      "items": [
+        {
+          "name": "Fritierte Pouletschenkel-Knusperli",
+          "description": "Currysauce, Pilawreis & gedünstete Kefen",
+          "price": "18.50",
+          "category": "Teller 1",
+          "vegi": false
+        },
+        {
+          "name": "Geschmorter Kalbsbraten an Salbeijus",
+          "description": "Butternudeln & Wintergemüse",
+          "price": "18.50",
+          "category": "Teller 2",
+          "vegi": false
+        },
+        {
+          "name": "Linsen Dal mit Kokosnussmilch",
+          "description": "Mit Pitabrot & gebratenen Ananasscheiben",
+          "price": "18.50",
+          "category": "Teller 3",
+          "vegi": true
+        },
+        {
+          "name": "Gebratenes Rindssteak an Pfefferrahmsauce",
+          "description": "Pommes frites & Wintergemüse",
+          "price": "38.00",
+          "category": "acappella Hit",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-23T06:01:01+01:00"
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "smashlab": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}
