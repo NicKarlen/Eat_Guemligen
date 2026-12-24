@@ -1,0 +1,119 @@
+{
+  "schema": 2,
+  "date": "2026-12-24",
+  "weekday": "Donnerstag",
+  "generated_at": "2026-12-24T06:01:03+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "note": "Do. 24.12. tab is active, but it only shows a holiday greeting from the Gümligenpark team (no dishes).",
+      "checked_at": "2026-12-24T06:01:03+01:00"
+    },
+    "sv-haco": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "note": "Der Tab für Do. 24.12. ist aktiv, zeigt aber «Keine Daten» – kein Menü für heute veröffentlicht.",
+      "checked_at": "2026-12-24T06:01:03+01:00"
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Älpler Maggronen",
+          "description": "Mit Röstzwiebeln, Apfelmus und knackigem Marktsalat",
+          "price": "13.95",
+          "category": "Tagesangebot",
+          "vegi": true
+        },
+        {
+          "name": "Rindsvoressen nach Basler Art",
+          "description": "Mit Knöpfli und grünen Bio-Bohnen",
+          "price": "15.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        },
+        {
+          "name": "Spicy Chicken Wings",
+          "description": "Mit BBQ-Sauce und Kartoffelwedges",
+          "price": "9.95",
+          "category": "Tagesangebot",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-24T06:01:03+01:00"
+    },
+    "mattenhof": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "note": "Page shows Montag, 4. Januar 2027, not today (Donnerstag, 24.12.2026).",
+      "checked_at": "2026-12-24T06:01:03+01:00"
+    },
+    "bonapp": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-52.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-01.pdf"
+      ],
+      "note": "Donnerstag 24.12.2026 (Heiligabend): Betriebsferien bis 03.01.2027, kein Menü.",
+      "checked_at": "2026-12-24T06:01:03+01:00"
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-52-Allee-Cafe.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-53-Allee-Cafe-.pdf"
+      ],
+      "items": [
+        {
+          "name": "Pastetli",
+          "description": "Mit feiner Fleischfüllung, Reis, Rüebli und Erbsli",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "Spaghetti an Tomatensauce",
+          "description": "",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-24T06:01:03+01:00"
+    },
+    "acappella": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Januar/04._-_08.01.2027_Wochenkarte_aca..pdf"
+      ],
+      "note": "Die verfügbaren Wochenkarten gelten für 21.–23. Dezember 2026 und 04.–08. Januar 2027. Für den 24.12.2026 ist keine Karte vorhanden.",
+      "checked_at": "2026-12-24T06:01:03+01:00"
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "smashlab": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}
