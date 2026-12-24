@@ -2,23 +2,23 @@
   "schema": 2,
   "date": "2026-12-24",
   "weekday": "Donnerstag",
-  "generated_at": "2026-12-24T08:30:53+01:00",
+  "generated_at": "2026-12-24T10:30:50+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "no_menu_today",
       "source_urls": [
         "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
       ],
-      "note": "Heute (24.12.) steht nur der Hinweis 'Das Gümligenpark-Team wünscht Ihnen angenehme Feiertage.' – kein Menü.",
-      "checked_at": "2026-12-24T08:30:53+01:00"
+      "note": "Do. 24.12. tab is active, but it only shows a holiday message (Das Gümligenpark-Team wünscht Ihnen angenehme Feiertage) and no dishes.",
+      "checked_at": "2026-12-24T10:30:50+01:00"
     },
     "sv-haco": {
       "status": "no_menu_today",
       "source_urls": [
         "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
       ],
-      "note": "Der Tab für Do. 24.12. ist aktiv, zeigt aber 'Keine Daten' – kein Menü veröffentlicht.",
-      "checked_at": "2026-12-24T08:30:53+01:00"
+      "note": "Der Tab für Do. 24.12. ist aktiv, zeigt aber nur 'Keine Daten' – kein Menü vorhanden.",
+      "checked_at": "2026-12-24T10:30:50+01:00"
     },
     "coop": {
       "status": "ok",
@@ -55,8 +55,8 @@
       "source_urls": [
         "https://www.restaurant-mattenhof.ch/tageskarte/"
       ],
-      "note": "Page shows Montag, 4. Januar 2027, not today (24.12.2026).",
-      "checked_at": "2026-12-24T08:30:53+01:00"
+      "note": "Page shows Montag, 4. Januar 2027, not today (Donnerstag, 24.12.2026).",
+      "checked_at": "2026-12-24T10:30:50+01:00"
     },
     "bonapp": {
       "status": "no_menu_today",
@@ -64,8 +64,8 @@
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-52.pdf",
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-01.pdf"
       ],
-      "note": "Heiligabend 24.12.2026: Betriebsferien bis 03.01.2027, kein Tagesmenü.",
-      "checked_at": "2026-12-24T08:30:53+01:00"
+      "note": "Donnerstag 24.12.2026 (Heiligabend): Betriebsferien bis 03.01.2027, kein Tagesmenü.",
+      "checked_at": "2026-12-24T10:30:50+01:00"
     },
     "allee-cafe": {
       "status": "ok",
@@ -97,8 +97,8 @@
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf",
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Januar/04._-_08.01.2027_Wochenkarte_aca..pdf"
       ],
-      "note": "Available weekly cards cover 21.–23.12.2026 and 04.–08.01.2027; none covers Thursday 24.12.2026.",
-      "checked_at": "2026-12-24T08:30:53+01:00"
+      "note": "Die Wochenkarte gilt für 21.–23. Dezember 2026; für Donnerstag, 24.12. ist keine Karte vorhanden (nächste Karte erst 04.–08. Januar 2027).",
+      "checked_at": "2026-12-24T10:30:50+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
