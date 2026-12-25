@@ -2,23 +2,23 @@
   "schema": 2,
   "date": "2026-12-25",
   "weekday": "Freitag",
-  "generated_at": "2026-12-25T06:01:08+01:00",
+  "generated_at": "2026-12-25T08:30:54+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "no_menu_today",
       "source_urls": [
         "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
       ],
-      "note": "Am 25.12. zeigt die Seite nur den Hinweis 'Das Gümligenpark-Team wünscht Ihnen angenehme Feiertage.' – kein Tagesmenü.",
-      "checked_at": "2026-12-25T06:01:08+01:00"
+      "note": "Active tab Fr. 25.12. shows only a holiday message: 'Das Gümligenpark-Team wünscht Ihnen angenehme Feiertage.' No dishes listed.",
+      "checked_at": "2026-12-25T08:30:54+01:00"
     },
     "sv-haco": {
       "status": "no_menu_today",
       "source_urls": [
         "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
       ],
-      "note": "Der Tab für Fr. 25.12. ist aktiv, zeigt aber «Keine Daten» (Weihnachten, kein Menü).",
-      "checked_at": "2026-12-25T06:01:08+01:00"
+      "note": "Der Tab Fr. 25.12. ist aktiv, zeigt aber 'Keine Daten'. Es wird kein Menü angezeigt (Feiertag).",
+      "checked_at": "2026-12-25T08:30:54+01:00"
     },
     "coop": {
       "status": "ok",
@@ -63,7 +63,7 @@
         "https://www.restaurant-mattenhof.ch/tageskarte/"
       ],
       "note": "Page shows Montag, 4. Januar 2027, not today (Freitag, 25.12.2026).",
-      "checked_at": "2026-12-25T06:01:08+01:00"
+      "checked_at": "2026-12-25T08:30:54+01:00"
     },
     "bonapp": {
       "status": "no_menu_today",
@@ -71,8 +71,8 @@
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-52.pdf",
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-01.pdf"
       ],
-      "note": "Freitag 25.12.2026 ist Weihnachten; im Menüplan steht für diesen Tag kein Tagesmenü (Menu 1/Menu 2), nur das permanente Angebot (Pasta Hit, Classico, Snacks usw.). Zudem Betriebsferien bis 03.01.2027 ",
-      "checked_at": "2026-12-25T06:01:08+01:00"
+      "note": "Freitag 25.12.2026 (Weihnachten) hat im Wochenplan keine Menüs 1/2. Donnerstag steht bei Betriebsferien bis 03.01.2027. Die Angebote unter «Vorbestellen» (Pasta Hit, Classico usw.) sind nicht Teil des",
+      "checked_at": "2026-12-25T08:30:54+01:00"
     },
     "allee-cafe": {
       "status": "no_menu_today",
@@ -80,8 +80,8 @@
         "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-52-Allee-Cafe.pdf",
         "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-53-Allee-Cafe-.pdf"
       ],
-      "note": "Freitag, 25. Dezember: Geschlossen (Weihnachten)",
-      "checked_at": "2026-12-25T06:01:08+01:00"
+      "note": "Freitag, 25. Dezember: Geschlossen",
+      "checked_at": "2026-12-25T08:30:54+01:00"
     },
     "acappella": {
       "status": "no_menu_today",
@@ -89,8 +89,8 @@
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf",
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Januar/04._-_08.01.2027_Wochenkarte_aca..pdf"
       ],
-      "note": "Available weekly menus cover 21.-23.12.2026 and 04.-08.01.2027; none covers today, Friday 25.12.2026 (Christmas Day).",
-      "checked_at": "2026-12-25T06:01:08+01:00"
+      "note": "Available Wochenkarten cover 21.-23.12.2026 and 04.-08.01.2027; none covers today, Friday 25.12.2026.",
+      "checked_at": "2026-12-25T08:30:54+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
