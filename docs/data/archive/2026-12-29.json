@@ -1,0 +1,142 @@
+{
+  "schema": 2,
+  "date": "2026-12-29",
+  "weekday": "Dienstag",
+  "generated_at": "2026-12-29T06:01:03+01:00",
+  "restaurants": {
+    "sv-ubs": {
+      "status": "ok",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
+      ],
+      "items": [
+        {
+          "name": "Niedergegartes Schweinsnierstück",
+          "description": "Cafe de Paris Sauce, Texas Fries, Wurzelgemüse",
+          "price": "15.50",
+          "category": "Favorite",
+          "vegi": false
+        },
+        {
+          "name": "Panierte Quornschnitzel",
+          "description": "Cafe de Paris Sauce, Texas Fries, Wurzelgemüse",
+          "price": "14.50",
+          "category": "Vitality",
+          "vegi": true
+        }
+      ],
+      "note": "Salatbuffet geschlossen",
+      "checked_at": "2026-12-29T06:01:03+01:00"
+    },
+    "sv-haco": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
+      ],
+      "note": "Die Seite zeigt für «Diese Woche» keine Menüdaten («Keine Daten»).",
+      "checked_at": "2026-12-29T06:01:03+01:00"
+    },
+    "coop": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.coop-restaurant.ch/de/restaurantfinder/finderdetailpage.3316.html"
+      ],
+      "items": [
+        {
+          "name": "Orientalischer Falafel-Teller",
+          "description": "Mit geröstetem Blumenkohl, Cashew-Dip, Hummus, Pitabrot und knackigem Marktsalat",
+          "price": "13.95",
+          "category": "",
+          "vegi": true
+        },
+        {
+          "name": "Mediterranes Kaninchenragout",
+          "description": "Mit Polenta und gebackenem Fenchel",
+          "price": "15.95",
+          "category": "",
+          "vegi": false
+        },
+        {
+          "name": "Chicken Wings",
+          "description": "Mit BBQ-Sauce und Kartoffelwedges",
+          "price": "9.95",
+          "category": "",
+          "vegi": false
+        },
+        {
+          "name": "Cordon bleu mit Kräutern",
+          "description": "200g mit Schinken und Cantadou, Ketchup im Weckglas, Beilagen nach Wahl",
+          "price": "19.95",
+          "category": "",
+          "vegi": false
+        }
+      ],
+      "checked_at": "2026-12-29T06:01:03+01:00"
+    },
+    "mattenhof": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://www.restaurant-mattenhof.ch/tageskarte/"
+      ],
+      "note": "Die Seite zeigt das Menü für Montag, 4. Januar 2027, nicht für heute (Dienstag, 29.12.2026).",
+      "checked_at": "2026-12-29T06:01:03+01:00"
+    },
+    "bonapp": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-52.pdf",
+        "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-01.pdf"
+      ],
+      "note": "Betriebsferien vom 24.12.2026 bis 03.01.2027; die vorliegenden Menüpläne gelten für Woche 52 (21.–25.12.) und Woche 1 (ab 04.01.2027).",
+      "checked_at": "2026-12-29T06:01:03+01:00"
+    },
+    "allee-cafe": {
+      "status": "ok",
+      "source_urls": [
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-53-Allee-Cafe-.pdf",
+        "https://www.alenia.ch/app/uploads/sites/2/2026/12/Wo-1-Allee-Cafe-.pdf"
+      ],
+      "items": [
+        {
+          "name": "Schweinsrahmgulasch",
+          "description": "Breite Nudeln, gefüllte Tomate mit Erbsen",
+          "price": "15.50",
+          "category": "Menü 1",
+          "vegi": false
+        },
+        {
+          "name": "2 Stk Chäschüechli",
+          "description": "Salattellerli",
+          "price": "12.50",
+          "category": "Menü 3",
+          "vegi": true
+        }
+      ],
+      "checked_at": "2026-12-29T06:01:03+01:00"
+    },
+    "acappella": {
+      "status": "no_menu_today",
+      "source_urls": [
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf",
+        "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Januar/04._-_08.01.2027_Wochenkarte_aca..pdf"
+      ],
+      "note": "Keine Wochenkarte für den 29.12.2026: Die PDFs gelten für den 21.–23.12.2026 und den 04.–08.01.2027.",
+      "checked_at": "2026-12-29T06:01:03+01:00"
+    },
+    "sunan-thai": {
+      "status": "no_source"
+    },
+    "bas-kebap": {
+      "status": "no_source"
+    },
+    "smashlab": {
+      "status": "no_source"
+    },
+    "shokdee-thai": {
+      "status": "no_source"
+    },
+    "vennerstoeckli": {
+      "status": "no_source"
+    }
+  }
+}
