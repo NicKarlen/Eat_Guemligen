@@ -2,23 +2,23 @@
   "schema": 2,
   "date": "2026-12-31",
   "weekday": "Donnerstag",
-  "generated_at": "2026-12-31T06:01:07+01:00",
+  "generated_at": "2026-12-31T08:30:48+01:00",
   "restaurants": {
     "sv-ubs": {
       "status": "no_menu_today",
       "source_urls": [
         "https://sv-restaurant.ch/menu/UBS,%20G%C3%BCmligen,%20Bern/Mittagsmenu"
       ],
-      "note": "Am Tab Do. 31.12. steht nur ein Neujahrsgruss des Gümligenpark-Teams, keine Gerichte.",
-      "checked_at": "2026-12-31T06:01:07+01:00"
+      "note": "Am 31.12. ist kein Gericht aufgeführt, nur ein Neujahrsgruss des Gümligenpark-Teams.",
+      "checked_at": "2026-12-31T08:30:48+01:00"
     },
     "sv-haco": {
       "status": "no_menu_today",
       "source_urls": [
         "https://sv-restaurant.ch/menu/HACO,%20GIARDINO,%20G%C3%BCmligen/Mittagsmen%C3%BC"
       ],
-      "note": "Die Seite zeigt für die gewählte Woche («Diese Woche») nur «Keine Daten», es ist kein Menü aufgeführt.",
-      "checked_at": "2026-12-31T06:01:07+01:00"
+      "note": "Die Seite zeigt «Keine Daten» für «Diese Woche»; es ist kein Menü aufgeführt.",
+      "checked_at": "2026-12-31T08:30:48+01:00"
     },
     "coop": {
       "status": "ok",
@@ -55,8 +55,8 @@
       "source_urls": [
         "https://www.restaurant-mattenhof.ch/tageskarte/"
       ],
-      "note": "Die Seite zeigt Montag, 4. Januar 2027, nicht den heutigen 31.12.2026.",
-      "checked_at": "2026-12-31T06:01:07+01:00"
+      "note": "Die Seite zeigt Montag, 4. Januar 2027, nicht heute (31.12.2026).",
+      "checked_at": "2026-12-31T08:30:48+01:00"
     },
     "bonapp": {
       "status": "no_menu_today",
@@ -64,8 +64,8 @@
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-52.pdf",
         "https://bonapp.ch/wp-content/uploads/2026/12/Menueplan-EG-Woche-01.pdf"
       ],
-      "note": "Betriebsferien vom 24.12.2026 bis 03.01.2027; der nächste Wochenplan beginnt am 04.01.2027.",
-      "checked_at": "2026-12-31T06:01:07+01:00"
+      "note": "Betriebsferien vom 24.12.2026 bis 03.01.2027; nächster Menüplan ab 04.01.2027.",
+      "checked_at": "2026-12-31T08:30:48+01:00"
     },
     "allee-cafe": {
       "status": "ok",
@@ -97,8 +97,8 @@
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Dezember/21._-_23.12.2026_Wochenkarte_aca..pdf",
         "https://www.restaurant-acappella.ch/fileadmin/redaktion-restaurant_acappella/pdf/Wochenkarten/Januar/04._-_08.01.2027_Wochenkarte_aca..pdf"
       ],
-      "note": "Keine Wochenkarte für den 31.12.2026: Die vorhandenen PDFs gelten für den 21.–23.12.2026 und den 04.–08.01.2027.",
-      "checked_at": "2026-12-31T06:01:07+01:00"
+      "note": "Keine Wochenkarte für den 31.12.2026: vorhanden sind nur die Karten vom 21.–23.12.2026 und vom 04.–08.01.2027.",
+      "checked_at": "2026-12-31T08:30:48+01:00"
     },
     "sunan-thai": {
       "status": "no_source"
